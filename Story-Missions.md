@@ -1,5 +1,7 @@
 ## Base Game
 
+### Story Mission
+
 * [[Welcome to the Oldest House]]
 * [[Unknown Caller]]
 * [[Directorial Override]]
@@ -10,47 +12,63 @@
 * [[Finnish Tango]]
 * [[Polaris]]
 * [[Take Control]]
-* [[A Captive Audience]] (Side Mission)
-* [[A Good Defense]] (Side Mission)
-* [[A Matter of Time]] (Side Mission)
-* [[A Merry Chase]] (Side Mission)
-* [[Fridge Duty]] (Side Mission)
-* [[Langston's Runaways]] (Side Mission)
-* [[Mold Removal]] (Side Mission)
-* [[Mr. Tommasi]] (Side Mission)
-* [[Old Friends]] (Side Mission)
-* [[Old Growth]] (Side Mission)
-* [[Put a Record On]] (Side Mission)
-* [[Self-Reflection]] (Side Mission)
-* [[The Enemy Within]] (Side Mission)
-* [[What a Mess: Burn the Trash]] (Side Mission)
-* [[What a Mess: Clear the Clog]] (Side Mission)
-* [[What a Mess: Clear the Mold]] (Side Mission)
-* [[What a Mess: Even More Mold]] (Side Mission)
-* [[What a Mess: Take a Break]] (Side Mission)
-* [[What a Mess: Talk to the Plants]] (Side Mission)
+
+### Side Mission
+
+* [[A Captive Audience]]
+* [[A Good Defense]]
+* [[A Matter of Time]]
+* [[A Merry Chase]]
+* [[Fridge Duty]]
+* [[Langston's Runaways]]
+* [[Mold Removal]]
+* [[Mr. Tommasi]]
+* [[Old Friends]]
+* [[Old Growth]]
+* [[Put a Record On]]
+* [[Self-Reflection]]
+* [[The Enemy Within]]
+* [[What a Mess: Burn the Trash]]
+* [[What a Mess: Clear the Clog]]
+* [[What a Mess: Clear the Mold]]
+* [[What a Mess: Even More Mold]]
+* [[What a Mess: Take a Break]]
+* [[What a Mess: Talk to the Plants]]
 
 ## The Foundation
+
+### Story Mission
 
 * [[The Foundation]]
 * [[The Nail]]
 * [[The Pyramid]]
-* [[Found Footage]] (Side Mission)
-* [[Jesse Faden starring in "Swift Platform"]] (Side Mission)
-* [[Pope's Collection]] (Side Mission)
+
+### Side Mission
+
+* [[Found Footage]]
+* [[Jesse Faden starring in "Swift Platform"]]
+* [[Pope's Collection]]
 
 ## AWE (expansion)
+
+### Story Mission
 
 * [[A Dark Place]]
 * [[The Third Thing]]
 * [[It's Happening Again]]
-* [[Another Fine Mess: Burn the Dark]] (Side Mission)
-* [[Another Fine Mess: Clear the Mold]] (Side Mission)
-* [[Another Fine Mess: Nourish the Plants]] (Side Mission)
-* [[Dead in its Tracks]] (Side Mission)
-* [[Gerbil Took the Top Head]] (Side Mission)
-* [[Return to Sender]] (Side Mission)
-* [[SHÜM]] (Side Mission)
+
+### Side Mission
+
+* [[Another Fine Mess: Burn the Dark]]
+* [[Another Fine Mess: Clear the Mold]]
+* [[Another Fine Mess: Nourish the Plants]]
+* [[Dead in its Tracks]]
+* [[Gerbil Took the Top Head]]
+* [[Return to Sender]]
+* [[SHÜM]]
 
 ## PS4 Exclusive
-* [[Dr. Yoshimi Tokui's Guided Imagery Experience]] (Side Mission)
+
+### Side Mission
+
+* [[Dr. Yoshimi Tokui's Guided Imagery Experience]]
