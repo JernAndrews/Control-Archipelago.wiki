@@ -6,6 +6,6 @@ Welcome to the Control-Archipelago wiki!
 
 ## [[Map + Control Points | map]]
 
-## [[Document List | documents]]
+## [[Collectible List | collectibles]]
 
 ## [[Normal Playthrough Notes | Normal-Playthrough-Notes]]
