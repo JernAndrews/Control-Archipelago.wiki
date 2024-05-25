@@ -6,6 +6,8 @@ Welcome to the Control-Archipelago wiki!
 
 ## [[Story Missions | Story-Missions]]
 
+## [[Outfits | Outfits]]
+
 ## [[Map + Control Points | Map-Control-Points]]
 
 ## [[Collectible List | collectibles]]
