@@ -8,4 +8,4 @@ Welcome to the Control-Archipelago wiki!
 
 ## [[Document List | documents]]
 
-## [[Normal Playthrough Notes | playthrough]]
+## [[Normal Playthrough Notes | Normal-Playthrough-Notes]]
