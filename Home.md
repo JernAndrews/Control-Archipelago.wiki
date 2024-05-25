@@ -1,11 +1,11 @@
 Welcome to the Control-Archipelago wiki!
 
-[[Randomizer Options | randomizer-options]]
+## [[Randomizer Options | randomizer-options]]
 
-[[Story Blocking Checks | story-checks]]
+## [[Story Blocking Checks | story-checks]]
 
-[[Map + Control Points | map]]
+## [[Map + Control Points | map]]
 
-[[Document List | documents]]
+## [[Document List | documents]]
 
-[[Normal Playthrough Notes | playthrough]]
+## [[Normal Playthrough Notes | playthrough]]
