@@ -4,6 +4,8 @@ Welcome to the Control-Archipelago wiki!
 
 ## [[Story Blocking Checks | story-checks]]
 
+## [[Story Missions | Story-Missions]]
+
 ## [[Map + Control Points | Map-Control-Points]]
 
 ## [[Collectible List | collectibles]]
