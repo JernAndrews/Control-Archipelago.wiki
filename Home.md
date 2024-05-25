@@ -10,6 +10,8 @@ Welcome to the Control-Archipelago wiki!
 
 ## [[Map + Control Points | Map-Control-Points]]
 
-## [[Collectible List | collectibles]]
+## [[Collectibles List | collectibles]]
+
+## [[Secrets List | secrets]]
 
 ## [[Normal Playthrough Notes | Normal-Playthrough-Notes]]
