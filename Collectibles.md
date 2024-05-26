@@ -10,7 +10,7 @@ There are a total of 121 Collectibles in this group.
 
 ### Hiss Research
 There are a total of 19 Collectibles in this subgroup.
-* [[Hiss Agent (Collectible)|Hiss Research - Hiss Agent]]
+* [[Hiss Agent (Collectible)|Hiss Research ‐ Hiss Agent]]
 * [[Hiss Barrier (Collectible)|Hiss Research - Hiss Barrier]]
 * [[Hiss Charged (Collectible)|Hiss Research - Hiss Charged]]
 * [[Hiss Cluster (Collectible)|Hiss Research - Hiss Cluster]]
