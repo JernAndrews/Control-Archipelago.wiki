@@ -1,0 +1,1 @@
+go into the Janitor's Office and take the left door and follow the path to reach the Firebreak, levitate up and turn around, there will be a hole in the wall to the left of the path that Jesse came through, go into that hole to find the hidden location", 
