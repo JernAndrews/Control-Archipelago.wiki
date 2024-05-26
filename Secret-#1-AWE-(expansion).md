@@ -1,0 +1,1 @@
+head inside Filing and Processing and turn left, in the room with the projector, conference table and bright light, there will also be a portrait of a hole in the wall on the northern wall, break the wall there and head inside to find the hidden location
