@@ -1,0 +1,1 @@
+levitate using the broken platform to level 5 of the Panopticon, face the swan and turn left to see a section with a broken wall (past the half opened door to Section 2), levitate into it to and land in the corridor to reach the hidden location
