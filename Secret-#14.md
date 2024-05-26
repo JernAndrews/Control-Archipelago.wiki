@@ -1,0 +1,1 @@
+go down to the open area below the control point and into the area marked with the restroom sign, opposite to the control point, inside this area,there will be a bright lamp, look above and a hole will be visible in the roof, levitate into it to reach the hidden location
