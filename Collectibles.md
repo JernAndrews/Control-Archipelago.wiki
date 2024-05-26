@@ -74,7 +74,7 @@ There are a total of 48 Collectibles in this subgroup.
 * [[Reports ‐ Specimen Escape Assessment]] (AWE DLC)
 * [[Reports ‐ Talented Janitor]] (The Foundation DLC)
 * [[Reports ‐ Television Proposal]]
-* [[Reports ‐ Tennyson Report|Tennyson Report]]
+* [[Reports ‐ Tennyson Report]]
 * [[Reports ‐ Threshold Kids Proposal]]
 * [[Reports ‐ Tommasi's ID]]
 * [[Reports ‐ Underhill Background]] (AWE DLC)
@@ -85,15 +85,15 @@ There are a total of 48 Collectibles in this subgroup.
 There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Ahti's Cabin]]
 * [[Research ‐ Album Cover]]
-* [[Research ‐ Astral Exhibition|Astral Exhibition]]
-* [[Research ‐ Astral Plane (Research)|Astral Plane]]
+* [[Research ‐ Astral Exhibition]]
+* [[Research ‐ Astral Plane]]
 * [[Research ‐ Astral Plane Counteressay]]
 * [[Research ‐ Atlas Theory]]
-* [[Research ‐ Black Rock (Research)|Black Rock]]
+* [[Research ‐ Black Rock]]
 * [[Research ‐ Black Rock Prisms]]
 * [[Research ‐ Cave Paintings]] (The Foundation DLC)
 * [[Research ‐ Collective Unconscious]]
-* [[Research ‐ Control Points (Research)|Control Points]]
+* [[Research ‐ Control Points]]
 * [[Research ‐ Foundation Etchings]] (The Foundation DLC)
 * [[Research ‐ Foundation Pillar]] (The Foundation DLC)
 * [[Research ‐ Groupthink]]
@@ -102,10 +102,10 @@ There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Home Safe Tests]]
 * [[Research ‐ Leylines]] (The Foundation DLC)
 * [[Research ‐ Lucky Item Manifest]]
-* [[Research ‐ Mirror Altered Item|Mirror Altered Item]]
+* [[Research ‐ Mirror Altered Item]]
 * [[Research ‐ Mirror Containment]]
-* [[Research ‐ Mold Threshold|Mold Threshold]]
-* [[Research ‐ NSC|NSC]]
+* [[Research ‐ Mold Threshold]]
+* [[Research ‐ NSC]]
 * [[Research ‐ Night Springs Screenplay Pg. 1]] (AWE DLC)
 * [[Research ‐ Night Springs Screenplay Pg. 2]] (AWE DLC)
 * [[Research ‐ Night Springs Screenplay Pg. 3]] (AWE DLC)
@@ -120,15 +120,15 @@ There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Parautility]]
 * [[Research ‐ Pyramidic Geometry]] (The Foundation DLC)
 * [[Research ‐ Resonance Theory]]
-* [[Research ‐ Rituals (Research)|Rituals]]
-* [[Research ‐ Shaded Hartman|Shaded Hartman]] (AWE DLC)
+* [[Research ‐ Rituals]]
+* [[Research ‐ Shaded Hartman]] (AWE DLC)
 * [[Research ‐ Slide Projector Tests]]
 * [[Research ‐ Song Questionnaire]]
-* [[Research ‐ Synchronicity|Synchronicity]]
+* [[Research ‐ Synchronicity]]
 * [[Research ‐ Synchronicity Experiment]]
 * [[Research ‐ Technological Restrictions]]
-* [[Research ‐ The Formation|The Formation]]
-* [[Research ‐ The Shadow|The Shadow]] (AWE DLC)
+* [[Research ‐ The Formation]]
+* [[Research ‐ The Shadow]] (AWE DLC)
 * [[Research ‐ Threshold Utility]]
 * [[Research ‐ Threshold Utility Counteressay]]
 * [[Research ‐ Thresholds]]
@@ -146,16 +146,16 @@ There are a total of 85 Collectibles in this group.
 
 ### Objects of Power
 There are a total of 10 Collectibles in this subgroup.
-* [[OoP ‐ Ashtray and Cigarette|Ashtray and Cigarette]]
-* [[OoP ‐ Benicoff TV|Benicoff TV]]
-* [[OoP ‐ Floppy Disk (Case Files)|Floppy Disk]]
-* [[OoP ‐ Home Safe|Home Safe]]
-* [[OoP ‐ Hotline (Case Files)|Hotline]]
-* [[OoP ‐ Jukebox|Jukebox]]
-* [[OoP ‐ Merry-Go-Round Horse|Merry-Go-Round Horse]]
-* [[OoP ‐ Service Weapon|Service Weapon]]
-* [[OoP ‐ Slide Projector|Slide Projector]]
-* [[OoP ‐ X-Ray Light Box|X-Ray Light Box]]
+* [[OoP ‐ Ashtray and Cigarette]]
+* [[OoP ‐ Benicoff TV]]
+* [[OoP ‐ Floppy Disk]]
+* [[OoP ‐ Home Safe]]
+* [[OoP ‐ Hotline]]
+* [[OoP ‐ Jukebox]]
+* [[OoP ‐ Merry-Go-Round Horse]]
+* [[OoP ‐ Service Weapon]]
+* [[OoP ‐ Slide Projector]]
+* [[OoP ‐ X-Ray Light Box]]
 
 ### Altered World Events
 There are a total of 24 Collectibles in this subgroup.
