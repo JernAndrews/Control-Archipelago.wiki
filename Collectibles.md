@@ -137,9 +137,9 @@ There are a total of 51 Collectibles in this subgroup.
 
 ### Astral Research
 There are a total of 3 Collectibles in this subgroup, all of which are exclusive to The Foundation expansion.
-* [[Astral Research ‐ Astral Copy|Field Research: Astral Copy]]
-* [[Astral Research ‐ Astral Mimic|Field Research: Astral Mimic]]
-* [[Astral Research ‐ Astral Spike (Astral Research)|Field Research: Astral Spike]]
+* [[Astral Research ‐ Astral Copy|Astral-Research-‐-Field-Research:-Astral-Copy]]
+* [[Astral Research ‐ Astral Mimic|Astral-Research-‐-Field-Research:-Astral-Mimic]]
+* [[Astral Research ‐ Astral Spike (Astral Research)|Astral-Research-‐-Field-Research:-Astral-Spike]]
 
 ## Case Files
 There are a total of 85 Collectibles in this group.
