@@ -1,0 +1,1 @@
+head into data entry & filing and turn to the left and levitate up to the 4th floor, in the middle office, the same portrait of a hole in the wall will be visible, destroy the wall to reveal the hidden location
