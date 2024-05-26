@@ -4,5 +4,36 @@
 
 # Control Points
 
+## Base Game
+
+* [[Active Threshold]]
 * [[Central Executive]]
-* [[Dead Letters]]
+* [[Central Research]]
+* [[Logistics]]
+* [[Mail Room]]
+* [[NSC Power Plant Upper Level]]
+* [[Quarry Entrance]]
+* [[Transit Corridor]]
+* [[Upper Panopticon]]
+* [[Ventilation]]
+
+## The Foundation
+
+* [[Astral Collision]]
+* [[Crossroads]]
+* [[Astral Tower PE]]
+* [[Cave Bridge]]
+* [[Collapsed Department]]
+* [[Transit Access]]
+* [[Warehouse]]
+* [[Warehouse Rise]]
+
+## AWE (expansion)
+
+* [[Abandoned Offices]]
+* [[AWE Transit Bay]]
+* [[Eagle Limited AWE Entrance]]
+* [[Lower Access]]
+* [[Transit Terminal/Fra Mauro AWE Entrance]]
+
+
