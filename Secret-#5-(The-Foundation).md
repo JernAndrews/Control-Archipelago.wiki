@@ -1,0 +1,1 @@
+from the control point, go up the cave until you reach an area with floodlights, take a left and the warehouse will be visible, look down and a gap will be visible far below, levitate into the gap to find the hidden location
