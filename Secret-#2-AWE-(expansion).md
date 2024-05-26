@@ -1,0 +1,1 @@
+from Transit Terminal Control Point, find the elevator shaft and go up into the Observation Deck, from the Fra Mauro AWE Entrance walk forward to the Obervation Deck, in the Observation Deck, on the far right, there will be two elevator shafts, one open and one blocked by objects, clear these objects and drop down into the shaft to find the hidden location
