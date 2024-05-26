@@ -300,6 +300,36 @@
     * [Items ‐ Globe Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Globe-Procedures)
     * Activate P6 Breach Panel
     * Shortcut Security Locks, 1  Box
+    * [[Shelter]] 1 Box
+* Oceanview (Painting Rotate 
+* Panopticon Entrance
+    * [Items ‐ Thermos Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Thermos-Procedures)
+    * [Control Point ‐ Panopticon]
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
     * 
     * 
     * 
