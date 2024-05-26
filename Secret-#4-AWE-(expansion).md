@@ -1,0 +1,1 @@
+from the Control Point, drop down and head into the door marked with Bridge Operator, walk a few steps inside, turn around and look up, there will be a ledge above, levitate up to it to find this hidden location
