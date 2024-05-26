@@ -1,7 +1,7 @@
 ## Base Game
 | Secret # | Sector | Location | Control Point (Nearest) | Power Required | 
 | --- | --- | --- | --- | --- | 
-| [[Secret #1]] | Executive | Executive Affairs | [Central Executive]([Control-Point---Central-Executive]) | Levitate | 
+| [[Secret #1]] | Executive | Executive Affairs | [Central Executive](Control-Point---Central-Executive) | Levitate | 
 | [[Secret #2]] | Executive | Communications Dept. | [[Mail Room|Control-Point---Mail-Room]] | Levitate | 
 | [[Secret #3]] | Executive | Communications Dept. | [[Mail Room|Control-Point---Mail-Room]] | Mold Resistance | 
 | [[Secret #4]] | Maintenance | Access Corridor | [[Central Executive|Control-Point---Central-Executive]] | Levitate | 
