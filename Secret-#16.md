@@ -1,0 +1,1 @@
+go through Security and reach the Firebreak that leads to the Panopticon, levitate up and turn back to face the Firebreak and look to the right, there will be a hole in the wall, levitate into it to reach the hidden location
