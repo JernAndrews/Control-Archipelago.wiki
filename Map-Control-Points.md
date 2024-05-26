@@ -7,34 +7,34 @@
 ## Base Game
 
 * [[Control Point ‐ Active Threshold]]
-* [[Astral Exhibition]]
-* [[Central Executive]]
-* [[Central Research]]
-* [[Logistics]]
-* [[Mail Room]]
-* [[NSC Power Plant Upper Level]]
-* [[Quarry Entrance]]
-* [[Transit Corridor]]
-* [[Upper Panopticon]]
-* [[Ventilation]]
+* [[Control Point ‐ Astral Exhibition]]
+* [[Control Point ‐ Central Executive]]
+* [[Control Point ‐ Central Research]]
+* [[Control Point ‐ Logistics]]
+* [[Control Point ‐ Mail Room]]
+* [[Control Point ‐ NSC Power Plant Upper Level]]
+* [[Control Point ‐ Quarry Entrance]]
+* [[Control Point ‐ Transit Corridor]]
+* [[Control Point ‐ Upper Panopticon]]
+* [[Control Point ‐ Ventilation]]
 
 ## The Foundation
 
-* [[Astral Collision]]
-* [[Crossroads]]
-* [[Astral Tower PE]]
-* [[Cave Bridge]]
-* [[Collapsed Department]]
-* [[Transit Access]]
-* [[Warehouse]]
-* [[Warehouse Rise]]
+* [[Control Point ‐ Astral Collision]]
+* [[Control Point ‐ Crossroads]]
+* [[Control Point ‐ Astral Tower PE]]
+* [[Control Point ‐ Cave Bridge]]
+* [[Control Point ‐ Collapsed Department]]
+* [[Control Point ‐ Transit Access]]
+* [[Control Point ‐ Warehouse]]
+* [[Control Point ‐ Warehouse Rise]]
 
 ## AWE (expansion)
 
-* [[Abandoned Offices]]
-* [[AWE Transit Bay]]
-* [[Eagle Limited AWE Entrance]]
-* [[Lower Access]]
-* [[Transit Terminal/Fra Mauro AWE Entrance]]
+* [[Control Point ‐ Abandoned Offices]]
+* [[Control Point ‐ AWE Transit Bay]]
+* [[Control Point ‐ Eagle Limited AWE Entrance]]
+* [[Control Point ‐ Lower Access]]
+* [[Control Point ‐ Transit Terminal/Fra Mauro AWE Entrance]]
 
 
