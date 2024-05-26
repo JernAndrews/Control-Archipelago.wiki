@@ -11,24 +11,24 @@ There are a total of 121 Collectibles in this group.
 ### Hiss Research
 There are a total of 19 Collectibles in this subgroup.
 * [[Hiss Agent (Collectible)|Hiss Research ‐ Hiss Agent]]
-* [[Hiss Barrier (Collectible)|Hiss Research - Hiss Barrier]]
-* [[Hiss Charged (Collectible)|Hiss Research - Hiss Charged]]
-* [[Hiss Cluster (Collectible)|Hiss Research - Hiss Cluster]]
-* [[Hiss Demolition Expert (Collectible)|Hiss Research - Hiss Demolition Expert]]
-* [[Hiss Distorted (Collectible)|Hiss Research - Hiss Distorted]]
-* [[Hiss Elevated (Collectible)|Hiss Research - Hiss Elevated]]
-* [[Hiss Guard (Collectible)|Hiss Research - Hiss Guard]]
-* [[Hiss Ranger (Collectible)|Hiss Research - Hiss Ranger]]
-* [[Hiss Ranger (Airborne) (Collectible)|Hiss Research - Hiss Ranger (Airborne)]] (AWE DLC)
-* [[Hiss Sharpened (Collectible)|Hiss Research - Hiss Sharpened]] (The Foundation DLC)
-* [[Hiss Sniper (Collectible)|Hiss Research - Hiss Sniper]]
-* [[Hiss Trooper (Collectible)|Hiss Research - Hiss Trooper]]
-* [[Hiss Warped (Collectible)|Hiss Research - Hiss Warped]]
-* [[Hiss Research - Initial Impressions]]
-* [[Hiss Research - Linguistic Ability]]
-* [[Hiss Research - Speech Analysis]]
-* [[Hiss Research - Timeline of Events]]
-* [[Hiss Research - Variance in Alterations]]
+* [[Hiss Barrier (Collectible)|Hiss Research ‐ Hiss Barrier]]
+* [[Hiss Charged (Collectible)|Hiss Research ‐ Hiss Charged]]
+* [[Hiss Cluster (Collectible)|Hiss Research ‐ Hiss Cluster]]
+* [[Hiss Demolition Expert (Collectible)|Hiss Research ‐ Hiss Demolition Expert]]
+* [[Hiss Distorted (Collectible)|Hiss Research ‐ Hiss Distorted]]
+* [[Hiss Elevated (Collectible)|Hiss Research ‐ Hiss Elevated]]
+* [[Hiss Guard (Collectible)|Hiss Research ‐ Hiss Guard]]
+* [[Hiss Ranger (Collectible)|Hiss Research ‐ Hiss Ranger]]
+* [[Hiss Ranger (Airborne) (Collectible)|Hiss Research ‐ Hiss Ranger (Airborne)]] (AWE DLC)
+* [[Hiss Sharpened (Collectible)|Hiss Research ‐ Hiss Sharpened]] (The Foundation DLC)
+* [[Hiss Sniper (Collectible)|Hiss Research ‐ Hiss Sniper]]
+* [[Hiss Trooper (Collectible)|Hiss Research ‐ Hiss Trooper]]
+* [[Hiss Warped (Collectible)|Hiss Research ‐ Hiss Warped]]
+* [[Hiss Research ‐ Initial Impressions]]
+* [[Hiss Research ‐ Linguistic Ability]]
+* [[Hiss Research ‐ Speech Analysis]]
+* [[Hiss Research ‐ Timeline of Events]]
+* [[Hiss Research ‐ Variance in Alterations]]
 
 ### Reports
 There are a total of 48 Collectibles in this subgroup.
