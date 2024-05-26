@@ -1,0 +1,1 @@
+go to the sector elevator and go to Maintenance Sector Access Corridor, right outside the elevator, look up, there will be a hole in the roof, levitate to it and keep levitating up to reach the platform which is the hidden location
