@@ -1,0 +1,1 @@
+from the Quarry Entrance Control Point, go towards the quarry and look up on the left, there will be some gaps in the wall, levitate towards them and inside, there will be a Clearance Level 5 door, go inside and levitate up till level 04 where there will be an opening with platforms, follow the path to reach the hidden location
