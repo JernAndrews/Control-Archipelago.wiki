@@ -1,0 +1,1 @@
+from the balcony like area next to the Control Point, look towards the direction of the sector elevator, a room can bee seen on the wall on the right, just below the balcony, levitate into the room to reach the hidden location
