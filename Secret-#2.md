@@ -1,0 +1,1 @@
+from the Mail Room Control Point, go north towards the Communications Dept. and climb the staircase, at the top of the stairs, there will be another staricase leading to a landing with two doors, the double doors on the north lead to the room with this hidden location, levitate to the top of the first structure, right inside the door to reach the hidden location
