@@ -7,6 +7,7 @@
 ## Base Game
 
 * [[Active Threshold]]
+* [[Astral Exhibition]]
 * [[Central Executive]]
 * [[Central Research]]
 * [[Logistics]]
