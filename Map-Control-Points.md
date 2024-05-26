@@ -6,7 +6,7 @@
 
 ## Base Game
 
-* [[Active Threshold]]
+* [[Control Point ‐ Active Threshold]]
 * [[Astral Exhibition]]
 * [[Central Executive]]
 * [[Central Research]]
