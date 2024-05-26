@@ -15,3 +15,5 @@ Welcome to the Control-Archipelago wiki!
 ## [[Secrets List | secrets]]
 
 ## [[Normal Playthrough Notes | Normal-Playthrough-Notes]]
+
+## [[Things To Check | Things-To-Check]]
