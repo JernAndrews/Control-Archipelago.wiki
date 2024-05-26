@@ -1,0 +1,1 @@
+the hidden location is located in the left side of the third and highest bridge like structures in the cave system, form the control point, turn left and levitate to the thrid bridge and walk into the cave in the left to find the hidden location
