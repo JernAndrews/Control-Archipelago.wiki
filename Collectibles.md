@@ -389,7 +389,7 @@ There is one Collectible in this subgroup, which is exclusive to The Foundation 
 ### FBC Recordings
 There are a total of 23 Collectibles in this subgroup.
 * [[Recordings ‐ AI52 Testing]]
-* [[Recordings ‐ Astralnaut Liability]
+* [[Recordings ‐ Astralnaut Liability]]
 * [[Recordings ‐ Dr. Hartman's Notes: Next Steps]] (AWE DLC)
 * [[Recordings ‐ Dr. Hartman's Notes: The Darkness]] (AWE DLC)
 * [[Recordings ‐ Expedition Debrief]]
