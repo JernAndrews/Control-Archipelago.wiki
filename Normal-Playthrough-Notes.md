@@ -147,16 +147,162 @@
     * [[Control Point ‐ Astral Exhibition]]
     * [[Presentations ‐ Astral Spike (Multimedia)]]
     * [[Research ‐ Astral Exhibition]]
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Spike Room
+    * 1 Box
+    * Mission Update - [[Mission - Old Boy's Club]]
+* Parapsychology
+    * Red Blocked (by battle)
+    * [Hiss Research ‐ Hiss Cluster](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Cluster)
+    * Mission Update - [[Mission - Old Boy's Club]]
+    * [[Control Point ‐ Parapsychology]]
+    * 2 Box (Ladder Accessible)
+    * [Research ‐ Groupthink](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Groupthink)
+    * [Reports ‐ Astralnauts Information](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Astralnauts-Information)
+    * [A Captive Audience](https://github.com/JernAndrews/Control-Archipelago/wiki/A-Captive-Audience)
+    * [Official ‐ Precognitive Powers](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Precognitive-Powers)
+    * [Reports ‐ Recording Chair Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Recording-Chair-Procedures)
+* Extrasensory Lab
+    * [Official ‐ Sensory Tank Purpose](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Sensory-Tank-Purpose)
+    * [Reports ‐ Dr. Tokui Investigation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Dr.-Tokui-Investigation)
+    * 1 Box
+    * [[Mod PS4 Content?]]
+* Hypnosis Lab
+    * [[Hedron Puzzle]]
+    * 1 Box
+    * [Recordings ‐ Astralnaut Liability](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Astralnaut-Liability)
+* [[X-Ray Lightbox Astral Plane]]
+    * 1 Mod
+    * [OoP ‐ X-Ray Light Box](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-X-Ray-Light-Box)
+    * Mission Complete: [A Captive Audience](https://github.com/JernAndrews/Control-Archipelago/wiki/A-Captive-Audience)
+    * Shortcut - Central Research
+* Central Research (Outside Luck & Probability)
+    * (Bathroom) [Items ‐ Rubber Duck Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Rubber-Duck-Supplement)
+    * [Control Point ‐ Central Research](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Central-Research)
+* Luck * Probability 
+    * [[Story Block]] Marshall given, door unlock 
+    * [[Level 5 Access]] Door - [[Luck Puzzle]]
+* Ritual Division
+    * [[Titlecard]]
+    * [[Mini-Boss]] Parakinesology Chief Lewis
+    * [Hiss Research ‐ Hiss Warped](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Warped)
+    * [[Control Point ‐ Ritual Division]]
+    * [[Shelter]] 1 Box, [Reports ‐ Threshold Kids Proposal](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Threshold-Kids-Proposal)
+    * [[Shelter]] 1 Box
+* Ritual Offices
+    * [Official ‐ Carla: File Received](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Carla%3A-File-Received)
+    * [Research ‐ Rituals](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Rituals)
+    * [[Backtrack]] Ritual Division - Top Pillars (Levitate or Dash)
+* Synchronicity Lab
+    * [[Titlecard]]
+    * [Research ‐ Synchronicity Experiment](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Synchronicity-Experiment)
+    * Mirror Testing [[Level 6 Access]]
+* Protective Studies
+    * 3 Box
+    * [Recordings ‐ AI52 Testing](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-AI52-Testing)
+    * [[Story Block]] Duck Door
+    * Polaris Popup in Hallway
+    * Levitate Accessible Room in Manufacture Closet
+    * [[Hedron Puzzle]]
+* HRA Lab
+    * [[Titlecard]]
+    * Mission Update - [[Mission - Old Boy's Club]]
+    * [Research ‐ Black Rock Prisms](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Black-Rock-Prisms)
+    * [[Punchcard Puzzle]]
+    * [[Level 4 Keycard]]
+    * [[Quarry Cutscene]]
+    * Mission Start [Threshold](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold)
+    * [Presentations ‐ Resonance](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Resonance)
+    * [Board ‐ Objects of Power (Hotline)](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Objects-of-Power-%28Hotline%29)
+    * [[Story Block]] HRA Exit
+    * Shortcut Central Research Near Elevator
+* Central Research Threshold Entrance
+    * 2 Box (Levitate or Dash)
+    * Power Control Box
+    * [[Level 4 Access]]
+    * [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
+    * [Research ‐ Mold Threshold](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Mold-Threshold)
+    * [Non-Official ‐ Underhill: Checking In](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Underhill%3A-Checking-In)
+    * [Research ‐ Threshold Utility Counteressay](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Threshold-Utility-Counteressay)
+* Mold Area
+    * 6 Box
+    * [Items ‐ Pink Flamingo Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Pink-Flamingo-Supplement)
+    * [Control Point ‐ Active Threshold](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Active-Threshold)
+    * Levitate Backtrack
+    * [Items ‐ Picnic Basket Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Picnic-Basket-Procedures)
+    * [Threshold Kids ‐ When You're Caught in a House Shift](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-When-You%27re-Caught-in-a-House-Shift)
+    * Mission Update Wait - [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
+* Maintainence - Turbine Room
+    * 1 Box
+    * {{Power Block Puzzle]]
+    * Shortcut Levitate Accessible Back
+    * Oceanview Move Puzzle
+* Post-Firebreak Black Rock 
+    * 2 Box
+    * [[Level 5 Access]] (Not needed? Just Melee?)
+    * [Research ‐ Atlas Theory](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Atlas-Theory)
+    * [[Story Block]] Black Rock Processing
+* Atlas Chamber
+    * [[Control Point ‐ Atlas Chamber]]
+    * 1 Box
+    * [Presentations ‐ Oceanview Motel and Casino](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Oceanview-Motel-and-Casino)
+    * [[Shelter]] 1 Box
+    * [Recordings ‐ Expedition Debrief](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Expedition-Debrief)
+    * [[Story Block]] Talk to Arish
+* Black Rock Processing
+    * [[Story Block]] Door to Right
+    * [Items ‐ Swan Boat Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Swan-Boat-Procedures)
+    * [[Level 5 Access]] Door
+    * Angel Fight [Hiss Research ‐ Hiss Distorted](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Distorted)
+* Black Rock Lab
+    * [Presentations ‐ Black Rock (Multimedia)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Black-Rock-%28Multimedia%29)
+    * [Research ‐ Black Rock](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Black-Rock)
+    * [[Level 5 Keycard]]
+    * [[Level 5 Access]] Exit
+* Backtrack Level 5 Door
+    * 1 Box
+    * Levitate Section
+    * Shortcut begin of Atlas Chamber
+* Over NSC rooms
+    * Shortcut to Ventilation, 1 Box
+    * [Control Point ‐ NSC Power Plant Upper Level](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-NSC-Power-Plant-Upper-Level)
+    * [Research ‐ NSC](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-NSC)
+    * 1 Box
+    * [Items ‐ Fan Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Fan-Supplement)
+    * [[Shelter]] 1 Box
+* Quarry Entrance
+    * [[Title Card]]] BLACK ROCK QUARRY
+    * [[Story Block]] Quarry
+    * [[Level 5 Access]] Shortcut back to Furnace
+    * [Non-Official ‐ Quarry Equipment Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Quarry-Equipment-Order)
+    * 4 Box
+    * [Non-Official ‐ Darling: Dimensional Staffing](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Darling%3A-Dimensional-Staffing)
+    * [Non-Official ‐ Quarry Worker Incident](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Quarry-Worker-Incident)
+* Quarry
+    * [Reports ‐ Quarry Incident](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Quarry-Incident)
+    * [[Power Box Puzzle]]
+* Central Exectutive
+    * Mission Start [My Brother's Keeper](https://github.com/JernAndrews/Control-Archipelago/wiki/My-Brother%27s-Keeper)
+    * [Board ‐ Astral Constructs](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Astral-Constructs)
+* Medical Wing
+    * [[Title Card]]
+    * [[Level 6 Access]] Mold Room
+    * 2 Box
+    * [[Shelter]] 1 Box
+    * [[Story Block]] Door left Security
+    * [[Level 6 Access]] Door 2nd left Security
+* Medical Wing Radius
+    * [Reports ‐ Mold Autopsy](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Mold-Autopsy)
+    * Left Door, 1 Box
+    * Secret, 2 Box
+* Security
+    * 3 Box
+    * [[Level 6 Access]] Prime Candidate Program
+    * [Items ‐ Globe Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Globe-Procedures)
+    * Activate P6 Breach Panel
+    * Shortcut Security Locks, 1  Box
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
