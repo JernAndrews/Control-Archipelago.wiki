@@ -143,10 +143,10 @@
 ## (All linked)
 
 * Astral Exhibition
-** [Presentations ‐ Astral Plane (Darling Presentation)]
-** [Control Point ‐ Astral Exhibition]
-** [Presentations ‐ Astral Spike (Multimedia)]
-** [Research ‐ Astral Exhibition]
+    * [[Presentations ‐ Astral Plane (Darling Presentation)]]
+    * [[Control Point ‐ Astral Exhibition]]
+    * [[Presentations ‐ Astral Spike (Multimedia)]]
+    * [[Research ‐ Astral Exhibition]]
 
 
 
