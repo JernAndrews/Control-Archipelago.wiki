@@ -8,7 +8,7 @@
  | [[Secret #5]] | Maintenance | Janitor's Office | [[Ventilation]] | Levitate | 
  | [[Secret #6]] | Maintenance | Firebreak | [[Ventilation]] | Levitate | 
  | [[Secret #7]] | Maintenance | NSC Power Plant | [[NSC Power Plant Upper Level]] | Levitate | 
- | [[Secret #8]] | Maintenance | Black Rock Quarry | [[Quarry Entrance]] | Levitate,Mold Resistance | 
+ | [[Secret #8]] | Maintenance | Black Rock Quarry | [[Quarry Entrance]] | Levitate, Mold Resistance | 
  | [[Secret #9]] | Maintenance | Black Rock Quarry | [[Quarry Entrance]] | Levitate | 
  | [[Secret #10]] | Research | Central Research | [[Central Research]] | Levitate | 
  | [[Secret #11]] | Research | Central Research | [[Central Research]] | Levitate, Mold Resistance | 
