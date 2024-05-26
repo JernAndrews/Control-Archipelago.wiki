@@ -1,0 +1,1 @@
+from the control point, turn around, away from the inverted pyramid, walk towards the edge and look to the left, there will be an island, go to the island and turn around, there will be two bathroom stalls, go into the stall on the right to find the hidden location
