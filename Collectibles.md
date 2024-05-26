@@ -10,20 +10,20 @@ There are a total of 121 Collectibles in this group.
 
 ### Hiss Research
 There are a total of 19 Collectibles in this subgroup.
-* [[Hiss Agent (Collectible)|Hiss Research ‐ Hiss Agent]]
-* [[Hiss Barrier (Collectible)|Hiss Research ‐ Hiss Barrier]]
-* [[Hiss Charged (Collectible)|Hiss Research ‐ Hiss Charged]]
-* [[Hiss Cluster (Collectible)|Hiss Research ‐ Hiss Cluster]]
-* [[Hiss Demolition Expert (Collectible)|Hiss Research ‐ Hiss Demolition Expert]]
-* [[Hiss Distorted (Collectible)|Hiss Research ‐ Hiss Distorted]]
-* [[Hiss Elevated (Collectible)|Hiss Research ‐ Hiss Elevated]]
-* [[Hiss Guard (Collectible)|Hiss Research ‐ Hiss Guard]]
-* [[Hiss Ranger (Collectible)|Hiss Research ‐ Hiss Ranger]]
-* [[Hiss Ranger (Airborne) (Collectible)|Hiss Research ‐ Hiss Ranger (Airborne)]] (AWE DLC)
-* [[Hiss Sharpened (Collectible)|Hiss Research ‐ Hiss Sharpened]] (The Foundation DLC)
-* [[Hiss Sniper (Collectible)|Hiss Research ‐ Hiss Sniper]]
-* [[Hiss Trooper (Collectible)|Hiss Research ‐ Hiss Trooper]]
-* [[Hiss Warped (Collectible)|Hiss Research ‐ Hiss Warped]]
+* [[Hiss Agent|Hiss Research ‐ Hiss Agent]]
+* [[Hiss Barrier|Hiss Research ‐ Hiss Barrier]]
+* [[Hiss Charged|Hiss Research ‐ Hiss Charged]]
+* [[Hiss Cluster|Hiss Research ‐ Hiss Cluster]]
+* [[Hiss Demolition Expert|Hiss Research ‐ Hiss Demolition Expert]]
+* [[Hiss Distorted|Hiss Research ‐ Hiss Distorted]]
+* [[Hiss Elevated|Hiss Research ‐ Hiss Elevated]]
+* [[Hiss Guard|Hiss Research ‐ Hiss Guard]]
+* [[Hiss Ranger|Hiss Research ‐ Hiss Ranger]]
+* [[Hiss Ranger (Airborne)|Hiss Research ‐ Hiss Ranger (Airborne)]] (AWE DLC)
+* [[Hiss Sharpened|Hiss Research ‐ Hiss Sharpened]] (The Foundation DLC)
+* [[Hiss Sniper|Hiss Research ‐ Hiss Sniper]]
+* [[Hiss Trooper|Hiss Research ‐ Hiss Trooper]]
+* [[Hiss Warped|Hiss Research ‐ Hiss Warped]]
 * [[Hiss Research ‐ Initial Impressions]]
 * [[Hiss Research ‐ Linguistic Ability]]
 * [[Hiss Research ‐ Speech Analysis]]
@@ -74,7 +74,7 @@ There are a total of 48 Collectibles in this subgroup.
 * [[Reports ‐ Specimen Escape Assessment]] (AWE DLC)
 * [[Reports ‐ Talented Janitor]] (The Foundation DLC)
 * [[Reports ‐ Television Proposal]]
-* [[Reports ‐ Tennyson Report (Collectible)|Tennyson Report]]
+* [[Reports ‐ Tennyson Report|Tennyson Report]]
 * [[Reports ‐ Threshold Kids Proposal]]
 * [[Reports ‐ Tommasi's ID]]
 * [[Reports ‐ Underhill Background]] (AWE DLC)
@@ -85,7 +85,7 @@ There are a total of 48 Collectibles in this subgroup.
 There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Ahti's Cabin]]
 * [[Research ‐ Album Cover]]
-* [[Research ‐ Astral Exhibition (Collectible)|Astral Exhibition]]
+* [[Research ‐ Astral Exhibition|Astral Exhibition]]
 * [[Research ‐ Astral Plane (Research)|Astral Plane]]
 * [[Research ‐ Astral Plane Counteressay]]
 * [[Research ‐ Atlas Theory]]
@@ -102,10 +102,10 @@ There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Home Safe Tests]]
 * [[Research ‐ Leylines]] (The Foundation DLC)
 * [[Research ‐ Lucky Item Manifest]]
-* [[Research ‐ Mirror Altered Item (Collectible)|Mirror Altered Item]]
+* [[Research ‐ Mirror Altered Item|Mirror Altered Item]]
 * [[Research ‐ Mirror Containment]]
-* [[Research ‐ Mold Threshold (Collectible)|Mold Threshold]]
-* [[Research ‐ NSC (Collectible)|NSC]]
+* [[Research ‐ Mold Threshold|Mold Threshold]]
+* [[Research ‐ NSC|NSC]]
 * [[Research ‐ Night Springs Screenplay Pg. 1]] (AWE DLC)
 * [[Research ‐ Night Springs Screenplay Pg. 2]] (AWE DLC)
 * [[Research ‐ Night Springs Screenplay Pg. 3]] (AWE DLC)
@@ -121,14 +121,14 @@ There are a total of 51 Collectibles in this subgroup.
 * [[Research ‐ Pyramidic Geometry]] (The Foundation DLC)
 * [[Research ‐ Resonance Theory]]
 * [[Research ‐ Rituals (Research)|Rituals]]
-* [[Research ‐ Shaded Hartman (Collectible)|Shaded Hartman]] (AWE DLC)
+* [[Research ‐ Shaded Hartman|Shaded Hartman]] (AWE DLC)
 * [[Research ‐ Slide Projector Tests]]
 * [[Research ‐ Song Questionnaire]]
-* [[Research ‐ Synchronicity (Collectible)|Synchronicity]]
+* [[Research ‐ Synchronicity|Synchronicity]]
 * [[Research ‐ Synchronicity Experiment]]
 * [[Research ‐ Technological Restrictions]]
-* [[Research ‐ The Formation (Collectible)|The Formation]]
-* [[Research ‐ The Shadow (Collectible)|The Shadow]] (AWE DLC)
+* [[Research ‐ The Formation|The Formation]]
+* [[Research ‐ The Shadow|The Shadow]] (AWE DLC)
 * [[Research ‐ Threshold Utility]]
 * [[Research ‐ Threshold Utility Counteressay]]
 * [[Research ‐ Thresholds]]
@@ -137,8 +137,8 @@ There are a total of 51 Collectibles in this subgroup.
 
 ### Astral Research
 There are a total of 3 Collectibles in this subgroup, all of which are exclusive to The Foundation expansion.
-* [[Astral Research ‐ Astral Copy (Collectible)|Field Research: Astral Copy]]
-* [[Astral Research ‐ Astral Mimic (Collectible)|Field Research: Astral Mimic]]
+* [[Astral Research ‐ Astral Copy|Field Research: Astral Copy]]
+* [[Astral Research ‐ Astral Mimic|Field Research: Astral Mimic]]
 * [[Astral Research ‐ Astral Spike (Astral Research)|Field Research: Astral Spike]]
 
 ## Case Files
@@ -146,16 +146,16 @@ There are a total of 85 Collectibles in this group.
 
 ### Objects of Power
 There are a total of 10 Collectibles in this subgroup.
-* [[OoP ‐ Ashtray and Cigarette (Collectible)|Ashtray and Cigarette]]
-* [[OoP ‐ Benicoff TV (Collectible)|Benicoff TV]]
+* [[OoP ‐ Ashtray and Cigarette|Ashtray and Cigarette]]
+* [[OoP ‐ Benicoff TV|Benicoff TV]]
 * [[OoP ‐ Floppy Disk (Case Files)|Floppy Disk]]
-* [[OoP ‐ Home Safe (Collectible)|Home Safe]]
+* [[OoP ‐ Home Safe|Home Safe]]
 * [[OoP ‐ Hotline (Case Files)|Hotline]]
-* [[OoP ‐ Jukebox (Collectible)|Jukebox]]
-* [[OoP ‐ Merry-Go-Round Horse (Collectible)|Merry-Go-Round Horse]]
-* [[OoP ‐ Service Weapon (Collectible)|Service Weapon]]
-* [[OoP ‐ Slide Projector (Collectible)|Slide Projector]]
-* [[OoP ‐ X-Ray Light Box (Collectible)|X-Ray Light Box]]
+* [[OoP ‐ Jukebox|Jukebox]]
+* [[OoP ‐ Merry-Go-Round Horse|Merry-Go-Round Horse]]
+* [[OoP ‐ Service Weapon|Service Weapon]]
+* [[OoP ‐ Slide Projector|Slide Projector]]
+* [[OoP ‐ X-Ray Light Box|X-Ray Light Box]]
 
 ### Altered World Events
 There are a total of 24 Collectibles in this subgroup.
@@ -362,22 +362,22 @@ There are a total of 21 Collectibles in this subgroup.
 * [[Astral Plane (Darling Presentation)|Astral Plane]]
 * [[Astral Spike (Multimedia)|Astral Spike]]
 * [[Black Rock (Multimedia)|Black Rock]]
-* [[Dylan Faden (Collectible)|Dylan Faden]]
+* [[Dylan Faden|Dylan Faden]]
 * [[Dyna-mite]]
 * [[Final Message]]
 * [[Floppy Disk (Multimedia)|Floppy Disk]]
-* [[HRAs (Collectible)|HRAs]]
-* [[Hedron (Collectible)|Hedron]]
+* [[HRAs|HRAs]]
+* [[Hedron|Hedron]]
 * [[Hotline (Multimedia)|Hotline]]
 * [[Large Scale HRA|Large Scale HRA]]
 * [[Objects of Power (Multimedia)|Objects of Power]]
-* [[Oceanview Motel and Casino (Collectible)|Oceanview Motel and Casino]]
-* [[Ordinary (Collectible)|Ordinary]]
-* [[Research Sector (Collectible)|Research Sector]]
-* [[Resonance (Collectible)|Resonance]]
+* [[Oceanview Motel and Casino|Oceanview Motel and Casino]]
+* [[Ordinary|Ordinary]]
+* [[Research Sector|Research Sector]]
+* [[Resonance|Resonance]]
 * [[Slidescape-36 (Multimedia)|Slidescape-36]]
 * [[Spare Footage|Spare Footage]]
-* [[The Oldest House (Collectible)|The Oldest House]]
+* [[The Oldest House|The Oldest House]]
 
 ### Altered Items
 There is one Collectible in this subgroup, which is exclusive to The Foundation expansion.
@@ -452,41 +452,41 @@ There are a total of 36 Collectibles in this subgroup.
 
 ### Trench
 There are a total of 12 Collectibles in this subgroup.
-* [[Ashtray Maze (Collectible)|Ashtray Maze]]
+* [[Ashtray Maze|Ashtray Maze]]
 * [[Control Points (Trench)|Control Points]]
 * [[Endless Grind]]
 * [[Hotline (Hotline)|Hotline]]
-* [[Internal Lockdown (Collectible)|Internal Lockdown]]
-* [[Management Team (Collectible)|Management Team]]
-* [[Northmoor (Collectible)|Northmoor]]
-* [[Oceanview Motel (Collectible)|Oceanview Motel]]
-* [[Panopticon (Collectible)|Panopticon]]
-* [[Prime Candidates (Collectible)|Prime Candidates]]
+* [[Internal Lockdown|Internal Lockdown]]
+* [[Management Team|Management Team]]
+* [[Northmoor|Northmoor]]
+* [[Oceanview Motel|Oceanview Motel]]
+* [[Panopticon|Panopticon]]
+* [[Prime Candidates|Prime Candidates]]
 * [[Slidescape-36 (Hotline)|Slidescape-36]]
 * [[The Coming Storm]]
 
 ### Board
 There are a total of 13 Collectibles in this subgroup.
-* [[Astral Constructs (Collectible)|Astral Constructs]]
-* [[Astral Entities (Collectible)|Astral Entities]] (The Foundation DLC)
-* [[Board Countermeasures (Collectible)|Board Countermeasures]]
+* [[Astral Constructs|Astral Constructs]]
+* [[Astral Entities|Astral Entities]] (The Foundation DLC)
+* [[Board Countermeasures|Board Countermeasures]]
 * [[Control Points (Board)|Control Points]]
 * [[Departure]] (The Foundation DLC)
 * [[Dissent]]
-* [[Former (Collectible)|Former]]
-* [[Foundation (Collectible)|Foundation]]
+* [[Former|Former]]
+* [[Foundation|Foundation]]
 * [[Objects of Power (Hotline)|Objects of Power]]
 * [[Rituals (Hotline)|Rituals]] (The Foundation DLC)
 * [[The Directorship]]
 * [[The Future]]
-* [[The Hiss (Collectible)|The Hiss]]
+* [[The Hiss|The Hiss]]
 
 ### Marshall
 There are a total of 5 Collectibles in this subgroup, all of which are The Foundation expansion exclusives.
 * [[Becoming Director]]
 * [[End of the World]]
 * [[Out of Options]]
-* [[The Foundation (Collectible)|The Foundation]]
+* [[The Foundation|The Foundation]]
 * [[Two Birds, One Bomb]]
 
 ### Wake
@@ -494,6 +494,6 @@ There are a total of 6 Collectibles in this subgroup, all of which are AWE expan
 * [[Faden Rides the Elevator]]
 * [[Hartman's Final Act]]
 * [[On Writing the Manuscript]]
-* [[The Third Thing (Collectible)|The Third Thing]]
-* [[Valhalla Nursing Home (Collectible)|Valhalla Nursing Home]]
+* [[The Third Thing|The Third Thing]]
+* [[Valhalla Nursing Home|Valhalla Nursing Home]]
 * [[Wake Writes a Beginning]]
