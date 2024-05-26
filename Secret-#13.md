@@ -1,0 +1,1 @@
+from the Control Point, turn towards the bright beam of light and go to the area behind the radio and tent and some ledges will be visible, levitate to the top using the ledges to reach the hidden location
