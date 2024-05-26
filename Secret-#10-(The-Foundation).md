@@ -1,0 +1,1 @@
+from the control point, reach Sector Lobby C and find the elevators that go up to the Morgue, Processes and Protocols Dept. near the safe room, open the elevator and defeat the mold enemy, walk inside to find the hidden location
