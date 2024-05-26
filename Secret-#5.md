@@ -1,0 +1,1 @@
+from the Control Point, head towards the Janitor's Office, instead of turning right to go into the office, turn left to go to the break room, same place where the mission ""A Merry Chase"" happened, look up to see a hole in the roof and levitate into it to reach the hidden location
