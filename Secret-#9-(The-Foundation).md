@@ -1,0 +1,1 @@
+from the control point, walk into Transit Control and get in the elevator, activate the elevator and immediately walk out of it to reveal the section below the elevator, jump down to this section to reach the hidden location
