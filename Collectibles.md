@@ -32,157 +32,157 @@ There are a total of 19 Collectibles in this subgroup.
 
 ### Reports
 There are a total of 48 Collectibles in this subgroup.
-* [[AWE Rising Frequency]]
-* [[Airplane Evaluation Order]]
-* [[Alice Wake Interview]] (AWE DLC)
-* [[Altered Item Behavior Changes]]
-* [[America Overnight Fatality]] (The Foundation DLC)
-* [[America Overnight Results]]
-* [[Astralnauts Information]]
-* [[Black Market]] (AWE DLC)
-* [[Blessed Organization]] (AWE DLC)
-* [[Bureau Expenditures]]
-* [[Darling Investigation]] (AWE DLC)
-* [[Data Breach]]
-* [[Director Faden Photograph]]
-* [[Director Investigation]] (AWE DLC)
-* [[Director Trench Photograph]]
-* [[Door Appearance]] (AWE DLC)
-* [[Dr. Tokui Investigation]]
-* [[Dylan Faden Observation]]
-* [[Dylan Faden Transcript]]
-* [[Employee Incident]]
-* [[Employee Misdemeanor]] (AWE DLC)
-* [[Ethics Investigation]] (AWE DLC)
-* [[Hartman Arrest]] (AWE DLC)
-* [[Hartman Background]] (AWE DLC)
-* [[Hotline Security Log]]
-* [[Investigation Order]]
-* [[Jesse Faden Movement Tracking]]
-* [[Mold Autopsy]]
-* [[NASA Cooperation Review]] (AWE DLC)
-* [[P6 Victim Autopsy]]
-* [[Panopticon Methods Proposal]]
-* [[Pope's Promotion]]
-* [[Portrait of Director Zachariah Trench]]
-* [[Power Cores]] (The Foundation DLC)
-* [[Quarry Incident]]
-* [[Recording Chair Procedures]]
-* [[Salvador's ID]]
-* [[Sealed Threshold Account]]
-* [[Shaded Specimen Captured]] (AWE DLC)
-* [[Specimen Escape Assessment]] (AWE DLC)
-* [[Talented Janitor]] (The Foundation DLC)
-* [[Television Proposal]]
-* [[Tennyson Report (Collectible)|Tennyson Report]]
-* [[Threshold Kids Proposal]]
-* [[Tommasi's ID]]
-* [[Underhill Background]] (AWE DLC)
-* [[Wake Evidence]] (AWE DLC)
-* [[Willow AWE Shipping Manifest]]
+* [[Reports ‐ AWE Rising Frequency]]
+* [[Reports ‐ Airplane Evaluation Order]]
+* [[Reports ‐ Alice Wake Interview]] (AWE DLC)
+* [[Reports ‐ Altered Item Behavior Changes]]
+* [[Reports ‐ America Overnight Fatality]] (The Foundation DLC)
+* [[Reports ‐ America Overnight Results]]
+* [[Reports ‐ Astralnauts Information]]
+* [[Reports ‐ Black Market]] (AWE DLC)
+* [[Reports ‐ Blessed Organization]] (AWE DLC)
+* [[Reports ‐ Bureau Expenditures]]
+* [[Reports ‐ Darling Investigation]] (AWE DLC)
+* [[Reports ‐ Data Breach]]
+* [[Reports ‐ Director Faden Photograph]]
+* [[Reports ‐ Director Investigation]] (AWE DLC)
+* [[Reports ‐ Director Trench Photograph]]
+* [[Reports ‐ Door Appearance]] (AWE DLC)
+* [[Reports ‐ Dr. Tokui Investigation]]
+* [[Reports ‐ Dylan Faden Observation]]
+* [[Reports ‐ Dylan Faden Transcript]]
+* [[Reports ‐ Employee Incident]]
+* [[Reports ‐ Employee Misdemeanor]] (AWE DLC)
+* [[Reports ‐ Ethics Investigation]] (AWE DLC)
+* [[Reports ‐ Hartman Arrest]] (AWE DLC)
+* [[Reports ‐ Hartman Background]] (AWE DLC)
+* [[Reports ‐ Hotline Security Log]]
+* [[Reports ‐ Investigation Order]]
+* [[Reports ‐ Jesse Faden Movement Tracking]]
+* [[Reports ‐ Mold Autopsy]]
+* [[Reports ‐ NASA Cooperation Review]] (AWE DLC)
+* [[Reports ‐ P6 Victim Autopsy]]
+* [[Reports ‐ Panopticon Methods Proposal]]
+* [[Reports ‐ Pope's Promotion]]
+* [[Reports ‐ Portrait of Director Zachariah Trench]]
+* [[Reports ‐ Power Cores]] (The Foundation DLC)
+* [[Reports ‐ Quarry Incident]]
+* [[Reports ‐ Recording Chair Procedures]]
+* [[Reports ‐ Salvador's ID]]
+* [[Reports ‐ Sealed Threshold Account]]
+* [[Reports ‐ Shaded Specimen Captured]] (AWE DLC)
+* [[Reports ‐ Specimen Escape Assessment]] (AWE DLC)
+* [[Reports ‐ Talented Janitor]] (The Foundation DLC)
+* [[Reports ‐ Television Proposal]]
+* [[Reports ‐ Tennyson Report (Collectible)|Tennyson Report]]
+* [[Reports ‐ Threshold Kids Proposal]]
+* [[Reports ‐ Tommasi's ID]]
+* [[Reports ‐ Underhill Background]] (AWE DLC)
+* [[Reports ‐ Wake Evidence]] (AWE DLC)
+* [[Reports ‐ Willow AWE Shipping Manifest]]
 
 ### Research
 There are a total of 51 Collectibles in this subgroup.
-* [[Ahti's Cabin]]
-* [[Album Cover]]
-* [[Astral Exhibition (Collectible)|Astral Exhibition]]
-* [[Astral Plane (Research)|Astral Plane]]
-* [[Astral Plane Counteressay]]
-* [[Atlas Theory]]
-* [[Black Rock (Research)|Black Rock]]
-* [[Black Rock Prisms]]
-* [[Cave Paintings]] (The Foundation DLC)
-* [[Collective Unconscious]]
-* [[Control Points (Research)|Control Points]]
-* [[Foundation Etchings]] (The Foundation DLC)
-* [[Foundation Pillar]] (The Foundation DLC)
-* [[Groupthink]]
-* [[Hedron Containment]]
-* [[History of the Oldest House]] (The Foundation DLC)
-* [[Home Safe Tests]]
-* [[Leylines]] (The Foundation DLC)
-* [[Lucky Item Manifest]]
-* [[Mirror Altered Item (Collectible)|Mirror Altered Item]]
-* [[Mirror Containment]]
-* [[Mold Threshold (Collectible)|Mold Threshold]]
-* [[NSC (Collectible)|NSC]]
-* [[Night Springs Screenplay Pg. 1]] (AWE DLC)
-* [[Night Springs Screenplay Pg. 2]] (AWE DLC)
-* [[Night Springs Screenplay Pg. 3]] (AWE DLC)
-* [[Night Springs Screenplay Pg. 4]] (AWE DLC)
-* [[Object and Item Distinctions]]
-* [[Ordinary AWE Stage 1.A]]
-* [[Ordinary AWE Stage 1.B]]
-* [[Ordinary AWE Stage 2]]
-* [[Ordinary AWE Stage 3]]
-* [[Ordinary AWE Stage 4.A]]
-* [[Ordinary AWE Stage 4.B]]
-* [[Parautility]]
-* [[Pyramidic Geometry]] (The Foundation DLC)
-* [[Resonance Theory]]
-* [[Rituals (Research)|Rituals]]
-* [[Shaded Hartman (Collectible)|Shaded Hartman]] (AWE DLC)
-* [[Slide Projector Tests]]
-* [[Song Questionnaire]]
-* [[Synchronicity (Collectible)|Synchronicity]]
-* [[Synchronicity Experiment]]
-* [[Technological Restrictions]]
-* [[The Formation (Collectible)|The Formation]]
-* [[The Shadow (Collectible)|The Shadow]] (AWE DLC)
-* [[Threshold Utility]]
-* [[Threshold Utility Counteressay]]
-* [[Thresholds]]
-* [[Urban Legends]]
-* [[Wake Photograph]] (AWE DLC)
+* [[Research ‐ Ahti's Cabin]]
+* [[Research ‐ Album Cover]]
+* [[Research ‐ Astral Exhibition (Collectible)|Astral Exhibition]]
+* [[Research ‐ Astral Plane (Research)|Astral Plane]]
+* [[Research ‐ Astral Plane Counteressay]]
+* [[Research ‐ Atlas Theory]]
+* [[Research ‐ Black Rock (Research)|Black Rock]]
+* [[Research ‐ Black Rock Prisms]]
+* [[Research ‐ Cave Paintings]] (The Foundation DLC)
+* [[Research ‐ Collective Unconscious]]
+* [[Research ‐ Control Points (Research)|Control Points]]
+* [[Research ‐ Foundation Etchings]] (The Foundation DLC)
+* [[Research ‐ Foundation Pillar]] (The Foundation DLC)
+* [[Research ‐ Groupthink]]
+* [[Research ‐ Hedron Containment]]
+* [[Research ‐ History of the Oldest House]] (The Foundation DLC)
+* [[Research ‐ Home Safe Tests]]
+* [[Research ‐ Leylines]] (The Foundation DLC)
+* [[Research ‐ Lucky Item Manifest]]
+* [[Research ‐ Mirror Altered Item (Collectible)|Mirror Altered Item]]
+* [[Research ‐ Mirror Containment]]
+* [[Research ‐ Mold Threshold (Collectible)|Mold Threshold]]
+* [[Research ‐ NSC (Collectible)|NSC]]
+* [[Research ‐ Night Springs Screenplay Pg. 1]] (AWE DLC)
+* [[Research ‐ Night Springs Screenplay Pg. 2]] (AWE DLC)
+* [[Research ‐ Night Springs Screenplay Pg. 3]] (AWE DLC)
+* [[Research ‐ Night Springs Screenplay Pg. 4]] (AWE DLC)
+* [[Research ‐ Object and Item Distinctions]]
+* [[Research ‐ Ordinary AWE Stage 1.A]]
+* [[Research ‐ Ordinary AWE Stage 1.B]]
+* [[Research ‐ Ordinary AWE Stage 2]]
+* [[Research ‐ Ordinary AWE Stage 3]]
+* [[Research ‐ Ordinary AWE Stage 4.A]]
+* [[Research ‐ Ordinary AWE Stage 4.B]]
+* [[Research ‐ Parautility]]
+* [[Research ‐ Pyramidic Geometry]] (The Foundation DLC)
+* [[Research ‐ Resonance Theory]]
+* [[Research ‐ Rituals (Research)|Rituals]]
+* [[Research ‐ Shaded Hartman (Collectible)|Shaded Hartman]] (AWE DLC)
+* [[Research ‐ Slide Projector Tests]]
+* [[Research ‐ Song Questionnaire]]
+* [[Research ‐ Synchronicity (Collectible)|Synchronicity]]
+* [[Research ‐ Synchronicity Experiment]]
+* [[Research ‐ Technological Restrictions]]
+* [[Research ‐ The Formation (Collectible)|The Formation]]
+* [[Research ‐ The Shadow (Collectible)|The Shadow]] (AWE DLC)
+* [[Research ‐ Threshold Utility]]
+* [[Research ‐ Threshold Utility Counteressay]]
+* [[Research ‐ Thresholds]]
+* [[Research ‐ Urban Legends]]
+* [[Research ‐ Wake Photograph]] (AWE DLC)
 
 ### Astral Research
 There are a total of 3 Collectibles in this subgroup, all of which are exclusive to The Foundation expansion.
-* [[Astral Copy (Collectible)|Field Research: Astral Copy]]
-* [[Astral Mimic (Collectible)|Field Research: Astral Mimic]]
-* [[Astral Spike (Astral Research)|Field Research: Astral Spike]]
+* [[Astral Research ‐ Astral Copy (Collectible)|Field Research: Astral Copy]]
+* [[Astral Research ‐ Astral Mimic (Collectible)|Field Research: Astral Mimic]]
+* [[Astral Research ‐ Astral Spike (Astral Research)|Field Research: Astral Spike]]
 
 ## Case Files
 There are a total of 85 Collectibles in this group.
 
 ### Objects of Power
 There are a total of 10 Collectibles in this subgroup.
-* [[Ashtray and Cigarette (Collectible)|Ashtray and Cigarette]]
-* [[Benicoff TV (Collectible)|Benicoff TV]]
-* [[Floppy Disk (Case Files)|Floppy Disk]]
-* [[Home Safe (Collectible)|Home Safe]]
-* [[Hotline (Case Files)|Hotline]]
-* [[Jukebox (Collectible)|Jukebox]]
-* [[Merry-Go-Round Horse (Collectible)|Merry-Go-Round Horse]]
-* [[Service Weapon (Collectible)|Service Weapon]]
-* [[Slide Projector (Collectible)|Slide Projector]]
-* [[X-Ray Light Box (Collectible)|X-Ray Light Box]]
+* [[OoP ‐ Ashtray and Cigarette (Collectible)|Ashtray and Cigarette]]
+* [[OoP ‐ Benicoff TV (Collectible)|Benicoff TV]]
+* [[OoP ‐ Floppy Disk (Case Files)|Floppy Disk]]
+* [[OoP ‐ Home Safe (Collectible)|Home Safe]]
+* [[OoP ‐ Hotline (Case Files)|Hotline]]
+* [[OoP ‐ Jukebox (Collectible)|Jukebox]]
+* [[OoP ‐ Merry-Go-Round Horse (Collectible)|Merry-Go-Round Horse]]
+* [[OoP ‐ Service Weapon (Collectible)|Service Weapon]]
+* [[OoP ‐ Slide Projector (Collectible)|Slide Projector]]
+* [[OoP ‐ X-Ray Light Box (Collectible)|X-Ray Light Box]]
 
 ### Altered World Events
 There are a total of 24 Collectibles in this subgroup.
-* [[Albany Summary]]
-* [[Albany Supplement]]
-* [[Bright Falls (1976) Summary]] (AWE DLC)
-* [[Bright Falls (1976) Supplement]] (AWE DLC)
-* [[Bright Falls Summary]]
-* [[Bright Falls Supplement]]
-* [[Butte Summary]]
-* [[Butte Supplement]]
-* [[Eagle Limited Summary]] (AWE DLC)
-* [[Eagle Limited Supplement]] (AWE DLC)
-* [[Emergency Call Summary]]
-* [[Emergency Call Supplement]]
-* [[Fra Mauro Summary]] (AWE DLC)
-* [[Fra Mauro Supplement]] (AWE DLC)
-* [[Havana Summary]]
-* [[Havana Supplement]]
-* [[Kyiv Summary]] (The Foundation DLC)
-* [[Kyiv Supplement]] (The Foundation DLC)
-* [[Meteor Hill Summary]] (The Foundation DLC)
-* [[Meteor Hill Supplement]] (The Foundation DLC)
-* [[Ordinary Summary]]
-* [[Ordinary Supplement]]
-* [[Sterling Summary]]
-* [[Sterling Supplement]]
+* [[Events ‐ Albany Summary]]
+* [[Events ‐ Albany Supplement]]
+* [[Events ‐ Bright Falls (1976) Summary]] (AWE DLC)
+* [[Events ‐ Bright Falls (1976) Supplement]] (AWE DLC)
+* [[Events ‐ Bright Falls Summary]]
+* [[Events ‐ Bright Falls Supplement]]
+* [[Events ‐ Butte Summary]]
+* [[Events ‐ Butte Supplement]]
+* [[Events ‐ Eagle Limited Summary]] (AWE DLC)
+* [[Events ‐ Eagle Limited Supplement]] (AWE DLC)
+* [[Events ‐ Emergency Call Summary]]
+* [[Events ‐ Emergency Call Supplement]]
+* [[Events ‐ Fra Mauro Summary]] (AWE DLC)
+* [[Events ‐ Fra Mauro Supplement]] (AWE DLC)
+* [[Events ‐ Havana Summary]]
+* [[Events ‐ Havana Supplement]]
+* [[Events ‐ Kyiv Summary]] (The Foundation DLC)
+* [[Events ‐ Kyiv Supplement]] (The Foundation DLC)
+* [[Events ‐ Meteor Hill Summary]] (The Foundation DLC)
+* [[Events ‐ Meteor Hill Supplement]] (The Foundation DLC)
+* [[Events ‐ Ordinary Summary]]
+* [[Events ‐ Ordinary Supplement]]
+* [[Events ‐ Sterling Summary]]
+* [[Events ‐ Sterling Supplement]]
 
 ### Altered Items
 There are a total of 51 Collectibles in this subgroup.
