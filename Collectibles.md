@@ -10,20 +10,20 @@ There are a total of 121 Collectibles in this group.
 
 ### Hiss Research
 There are a total of 19 Collectibles in this subgroup.
-* [[Hiss Agent|Hiss Research ‐ Hiss Agent]]
-* [[Hiss Barrier|Hiss Research ‐ Hiss Barrier]]
-* [[Hiss Charged|Hiss Research ‐ Hiss Charged]]
-* [[Hiss Cluster|Hiss Research ‐ Hiss Cluster]]
-* [[Hiss Demolition Expert|Hiss Research ‐ Hiss Demolition Expert]]
-* [[Hiss Distorted|Hiss Research ‐ Hiss Distorted]]
-* [[Hiss Elevated|Hiss Research ‐ Hiss Elevated]]
-* [[Hiss Guard|Hiss Research ‐ Hiss Guard]]
-* [[Hiss Ranger|Hiss Research ‐ Hiss Ranger]]
-* [[Hiss Ranger (Airborne)|Hiss Research ‐ Hiss Ranger (Airborne)]] (AWE DLC)
-* [[Hiss Sharpened|Hiss Research ‐ Hiss Sharpened]] (The Foundation DLC)
-* [[Hiss Sniper|Hiss Research ‐ Hiss Sniper]]
-* [[Hiss Trooper|Hiss Research ‐ Hiss Trooper]]
-* [[Hiss Warped|Hiss Research ‐ Hiss Warped]]
+* [[Hiss Research ‐ Hiss Agent]]
+* [[Hiss Research ‐ Hiss Barrier]]
+* [[Hiss Research ‐ Hiss Charged]]
+* [[Hiss Research ‐ Hiss Cluster]]
+* [[Hiss Research ‐ Hiss Demolition Expert]]
+* [[Hiss Research ‐ Hiss Distorted]]
+* [[Hiss Research ‐ Hiss Elevated]]
+* [[Hiss Research ‐ Hiss Guard]]
+* [[Hiss Research ‐ Hiss Ranger]]
+* [[Hiss Research ‐ Hiss Ranger (Airborne)]] (AWE DLC)
+* [[Hiss Research ‐ Hiss Sharpened]] (The Foundation DLC)
+* [[Hiss Research ‐ Hiss Sniper]]
+* [[Hiss Research ‐ Hiss Trooper]]
+* [[Hiss Research ‐ Hiss Warped]]
 * [[Hiss Research ‐ Initial Impressions]]
 * [[Hiss Research ‐ Linguistic Ability]]
 * [[Hiss Research ‐ Speech Analysis]]
@@ -360,27 +360,27 @@ There are a total of 9 Collectibles in this subgroup.
 
 ### Darling Presentations
 There are a total of 21 Collectibles in this subgroup.
-* [[Presentations ‐ Altered Items (Darling Presentation)|Altered Items]]
+* [[Presentations ‐ Altered Items (Darling Presentation)]]
 * [[Presentations ‐ Altered World Events]]
-* [[Presentations ‐ Astral Plane (Darling Presentation)|Astral Plane]]
-* [[Presentations ‐ Astral Spike (Multimedia)|Astral Spike]]
-* [[Presentations ‐ Black Rock (Multimedia)|Black Rock]]
-* [[Presentations ‐ Dylan Faden|Dylan Faden]]
+* [[Presentations ‐ Astral Plane (Darling Presentation)]]
+* [[Presentations ‐ Astral Spike (Multimedia)]]
+* [[Presentations ‐ Black Rock (Multimedia)]]
+* [[Presentations ‐ Dylan Faden]]
 * [[Presentations ‐ Dyna-mite]]
 * [[Presentations ‐ Final Message]]
-* [[Presentations ‐ Floppy Disk (Multimedia)|Floppy Disk]]
-* [[Presentations ‐ HRAs|HRAs]]
-* [[Presentations ‐ Hedron|Hedron]]
-* [[Presentations ‐ Hotline (Multimedia)|Hotline]]
-* [[Presentations ‐ Large Scale HRA|Large Scale HRA]]
-* [[Presentations ‐ Objects of Power (Multimedia)|Objects of Power]]
-* [[Presentations ‐ Oceanview Motel and Casino|Oceanview Motel and Casino]]
-* [[Presentations ‐ Ordinary|Ordinary]]
-* [[Presentations ‐ Research Sector|Research Sector]]
-* [[Presentations ‐ Resonance|Resonance]]
-* [[Presentations ‐ Slidescape-36 (Multimedia)|Slidescape-36]]
-* [[Presentations ‐ Spare Footage|Spare Footage]]
-* [[Presentations ‐ The Oldest House|The Oldest House]]
+* [[Presentations ‐ Floppy Disk (Multimedia)]]
+* [[Presentations ‐ HRAs]]
+* [[Presentations ‐ Hedron]]
+* [[Presentations ‐ Hotline (Multimedia)]]
+* [[Presentations ‐ Large Scale HRA]]
+* [[Presentations ‐ Objects of Power (Multimedia)]]
+* [[Presentations ‐ Oceanview Motel and Casino]]
+* [[Presentations ‐ Ordinary]]
+* [[Presentations ‐ Research Sector]]
+* [[Presentations ‐ Resonance]]
+* [[Presentations ‐ Slidescape-36 (Multimedia)]]
+* [[Presentations ‐ Spare Footage]]
+* [[Presentations ‐ The Oldest House]]
 
 ### Altered Items
 There is one Collectible in this subgroup, which is exclusive to The Foundation expansion.
@@ -389,7 +389,7 @@ There is one Collectible in this subgroup, which is exclusive to The Foundation 
 ### FBC Recordings
 There are a total of 23 Collectibles in this subgroup.
 * [[Recordings ‐ AI52 Testing]]
-* [[Recordings ‐ Astralnaut Liability]]
+* [[Recordings ‐ Astralnaut Liability]
 * [[Recordings ‐ Dr. Hartman's Notes: Next Steps]] (AWE DLC)
 * [[Recordings ‐ Dr. Hartman's Notes: The Darkness]] (AWE DLC)
 * [[Recordings ‐ Expedition Debrief]]
@@ -423,13 +423,13 @@ There are a total of 6 Collectibles in this subgroup.
 
 ### Threshold Kids
 There are a total of 7 Collectibles in this subgroup.
-* [[Threshold ‐ Altered Items (Threshold Kids)|Altered Items]]
-* [[Threshold ‐ Astral Plane (Threshold Kids)|Astral Plane]]
-* [[Threshold ‐ Keeping Secrets]]
-* [[Threshold ‐ Missing Momma]]
-* [[Threshold ‐ Rejected Episode]] (The Foundation DLC)
-* [[Threshold ‐ When You're Caught in a House Shift]]
-* [[Threshold ‐ You and Your Special Powers]]
+* [[Threshold Kids ‐ Altered Items (Threshold Kids)]]
+* [[Threshold Kids ‐ Astral Plane (Threshold Kids)]]
+* [[Threshold Kids ‐ Keeping Secrets]]
+* [[Threshold Kids ‐ Missing Momma]]
+* [[Threshold Kids ‐ Rejected Episode]] (The Foundation DLC)
+* [[Threshold Kids ‐ When You're Caught in a House Shift]]
+* [[Threshold Kids ‐ You and Your Special Powers]]
 
 ### Music
 There are a total of 5 Collectibles in this subgroup.
@@ -455,41 +455,41 @@ There are a total of 36 Collectibles in this subgroup.
 
 ### Trench
 There are a total of 12 Collectibles in this subgroup.
-* [[Trench ‐ Ashtray Maze|Ashtray Maze]]
-* [[Trench ‐ Control Points (Trench)|Control Points]]
+* [[Trench ‐ Ashtray Maze]]
+* [[Trench ‐ Control Points (Trench)]]
 * [[Trench ‐ Endless Grind]]
-* [[Trench ‐ Hotline (Hotline)|Hotline]]
-* [[Trench ‐ Internal Lockdown|Internal Lockdown]]
-* [[Trench ‐ Management Team|Management Team]]
-* [[Trench ‐ Northmoor|Northmoor]]
-* [[Trench ‐ Oceanview Motel|Oceanview Motel]]
-* [[Trench ‐ Panopticon|Panopticon]]
-* [[Trench ‐ Prime Candidates|Prime Candidates]]
-* [[Trench ‐ Slidescape-36 (Hotline)|Slidescape-36]]
+* [[Trench ‐ Hotline (Hotline)]]
+* [[Trench ‐ Internal Lockdown]]
+* [[Trench ‐ Management Team]]
+* [[Trench ‐ Northmoor]]
+* [[Trench ‐ Oceanview Motel]]
+* [[Trench ‐ Panopticon]]
+* [[Trench ‐ Prime Candidates]]
+* [[Trench ‐ Slidescape-36 (Hotline)]]
 * [[Trench ‐ The Coming Storm]]
 
 ### Board
 There are a total of 13 Collectibles in this subgroup.
-* [[Board ‐ Astral Constructs|Astral Constructs]]
-* [[Board ‐ Astral Entities|Astral Entities]] (The Foundation DLC)
-* [[Board ‐ Board Countermeasures|Board Countermeasures]]
-* [[Board ‐ Control Points (Board)|Control Points]]
+* [[Board ‐ Astral Constructs]]
+* [[Board ‐ Astral Entities]] (The Foundation DLC)
+* [[Board ‐ Board Countermeasures]]
+* [[Board ‐ Control Points (Board)]]
 * [[Board ‐ Departure]] (The Foundation DLC)
 * [[Board ‐ Dissent]]
-* [[Board ‐ Former|Former]]
-* [[Board ‐ Foundation|Foundation]]
-* [[Board ‐ Objects of Power (Hotline)|Objects of Power]]
-* [[Board ‐ Rituals (Hotline)|Rituals]] (The Foundation DLC)
+* [[Board ‐ Former]]
+* [[Board ‐ Foundation]]
+* [[Board ‐ Objects of Power (Hotline)]]
+* [[Board ‐ Rituals (Hotline)]] (The Foundation DLC)
 * [[Board ‐ The Directorship]]
 * [[Board ‐ The Future]]
-* [[Board ‐ The Hiss|The Hiss]]
+* [[Board ‐ The Hiss]]
 
 ### Marshall
 There are a total of 5 Collectibles in this subgroup, all of which are The Foundation expansion exclusives.
 * [[Marshall ‐ Becoming Director]]
 * [[Marshall ‐ End of the World]]
 * [[Marshall ‐ Out of Options]]
-* [[Marshall ‐ The Foundation|The Foundation]]
+* [[Marshall ‐ The Foundation]]
 * [[Marshall ‐ Two Birds, One Bomb]]
 
 ### Wake
@@ -497,6 +497,6 @@ There are a total of 6 Collectibles in this subgroup, all of which are AWE expan
 * [[Wake ‐ Faden Rides the Elevator]]
 * [[Wake ‐ Hartman's Final Act]]
 * [[Wake ‐ On Writing the Manuscript]]
-* [[Wake ‐ The Third Thing|The Third Thing]]
-* [[Wake ‐ Valhalla Nursing Home|Valhalla Nursing Home]]
+* [[Wake ‐ The Third Thing]]
+* [[Wake ‐ Valhalla Nursing Home]]
 * [[Wake ‐ Wake Writes a Beginning]]
