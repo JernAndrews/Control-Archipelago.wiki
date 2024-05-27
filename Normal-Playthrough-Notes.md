@@ -302,32 +302,54 @@
     * Shortcut Security Locks, 1  Box
     * [[Shelter]] 1 Box
 * Oceanview (Painting Rotate 
-* Panopticon Entrance
+* Panopticon Entrance & Floor 1
     * [Items ‐ Thermos Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Thermos-Procedures)
     * [Control Point ‐ Panopticon]
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+    * 2 Box
+    * [[Story Block Door]]
+* Panopticon Floor 4
+    * [Fridge Duty](https://github.com/JernAndrews/Control-Archipelago/wiki/Fridge-Duty)
+    * [Control Point ‐ Upper Panopticon](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Upper-Panopticon)
+    * TV + Boss Fight
+    * [Reports ‐ Salvador's ID](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Salvador%27s-ID)
+    * [Items ‐ Anchor Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Anchor-Supplement)
+    * [[Astral Plane TV]] 
+    * [OoP ‐ Benicoff TV](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Benicoff-TV)
+* Twisted Passage
+    * [Secret #17](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2317)
+    * [Items ‐ Paper Lantern Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Paper-Lantern-Supplement)
+    * [Items ‐ Post Box Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Post-Box-Procedures)
+* Panopticon Floor 5 + P6 Cell
+    * 3 Box
+    * [Board ‐ Control Points (Board)](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Control-Points-%28Board%29)
+    * [[Level 6 Access]]
+    * [Reports ‐ Dylan Faden Observation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Dylan-Faden-Observation)
+    * [Interviews ‐ Dylan Questioning](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Dylan-Questioning)
+* Return To Executive to Regroup Before Backtrack
+    * [Hiss Research ‐ Timeline of Events](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Timeline-of-Events)
+    * [Hiss Research ‐ Linguistic Ability](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Linguistic-Ability)
+    * [Hiss Research ‐ Speech Analysis](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Speech-Analysis)
+    * [Put a Record On](https://github.com/JernAndrews/Control-Archipelago/wiki/Put-a-Record-On)
+    * [[Level 6 Keycard]]
+    * [Recordings ‐ Salvador: Security Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Salvador%3A-Security-Order)
+* Post-Levitate Executive Sector
+    * [[Level 3 Access]] 1 Box
+    * [[Jukebox Access]]
+    * [Secret #1](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%231) 1 Box
+    * [[Level 4 Access]] Post-It Room [Non-Official ‐ Sticky Note Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Sticky-Note-Complaint) 1 Box
+    * Communications Corridor [[Level 1 Access]] Door 1 Box
+    * Cafeteria 1 Box
+    * Dead Letters 
+        * [[Level 2 Access]] [Dead Letters ‐ Fake Planes](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Fake-Planes)
+        * Office [Dead Letters ‐ Smoking Ban](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Smoking-Ban)
+        * Office [[Level 4 Access]] [Dead Letters ‐ White Kitchen](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-White-Kitchen)
+        * Third Floor [Dead Letters ‐ Pinstripe World](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Pinstripe-World) [Dead Letters ‐ Cat Clock](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Cat-Clock), 2 Box
+        * Top Floor [Dead Letters ‐ Our Whereabouts](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Our-Whereabouts) [Dead Letters ‐ Vivid Dreams](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Vivid-Dreams) 1 Box
+    * Communications Dept 1 Box
+    * PC Room [Secret #2](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%232) [Reports ‐ Data Breach](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Data-Breach)
+    * Mail Room 1 Box
+* The Formation
+    * [[Title Card]]
     * 
     * 
     * 
