@@ -350,6 +350,51 @@
     * Mail Room 1 Box
 * The Formation
     * [[Title Card]]
+    * FUCK THIS PLACE
+    * LIKE FUCK THIS There's likely shit here, but fuck it
+* Central Research (Mold Area)
+    * 5 Box 
+    * Mission Update: [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
+    * [Items ‐ Balloon Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Balloon-Procedures)
+    * [Recordings ‐ Threshold Log 1](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-1)
+    * [Recordings ‐ Threshold Log 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-2)
+    * [[Control Point ‐ Active Threshold Sublevel]]
+    * [[Control Point ‐ The Pit]]
+    * [Recordings ‐ Threshold Log 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-3)
+    * 1 Box
+    * Complete [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
+    * Start [Mold Removal](https://github.com/JernAndrews/Control-Archipelago/wiki/Mold-Removal)
+* Sealed Threshold
+    * [Reports ‐ Sealed Threshold Account](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Sealed-Threshold-Account)
+    * [[Control Point ‐ Sealed Threshold Atrium]]
+    * 3 Box
+    * Complete [The Enemy Within](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Enemy-Within)
+    * [Items ‐ Anchor Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Anchor-Procedures)
+* Fridge Duty
+    * [Reports ‐ Employee Incident](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Employee-Incident)
+    * 1 Box
+    * Astral Plane Former Fight
+    * [Board ‐ Former](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Former)
+    * Refridgerator DOc
+    * Start [Langston's Runaways](https://github.com/JernAndrews/Control-Archipelago/wiki/Langston%27s-Runaways)
+* Archives
+    * [Non-Official ‐ Book Club: Phillip](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Book-Club%3A-Phillip)
+    * [[Shelter]] 1 Box
+    * 6 Box
+    * 1 Box/Fight/Bullshit
+    * [[Level 6 Access]] [Presentations ‐ Altered Items (Darling Presentation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Altered-Items-%28Darling-Presentation%29)
+    * Secret Area 2 Box
+    * [Reports ‐ Altered Item Behavior Changes](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Altered-Item-Behavior-Changes)
+    * [Reports ‐ Panopticon Methods Proposal](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Panopticon-Methods-Proposal)
+DEAL WITH BOARD COUNTERMEASURES
+* Logistics, P6
+    * [Secret #15](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2315)
+    * 2 Box
+    * [Reports ‐ Tennyson Report](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Tennyson-Report)
+    * [[Level 6 Access]]
+    * [Items ‐ Mirror Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mirror-Supplement)
+* Prime Candidate Program
+    * [[Title Card]]
     * 
     * 
     * 
@@ -358,3 +403,47 @@
     * 
     * 
     * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+
+
+
