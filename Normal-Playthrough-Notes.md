@@ -155,7 +155,7 @@
     * [Hiss Research ‐ Hiss Cluster](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Cluster)
     * Mission Update - [[Mission - Old Boy's Club]]
     * [[Control Point ‐ Parapsychology]]
-    * 2 Box (Ladder Accessible)
+    * 3 Box (Ladder Accessible)
     * [Research ‐ Groupthink](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Groupthink)
     * [Reports ‐ Astralnauts Information](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Astralnauts-Information)
     * [A Captive Audience](https://github.com/JernAndrews/Control-Archipelago/wiki/A-Captive-Audience)
@@ -178,7 +178,13 @@
 * Central Research (Outside Luck & Probability)
     * (Bathroom) [Items ‐ Rubber Duck Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Rubber-Duck-Supplement)
     * [Control Point ‐ Central Research](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Central-Research)
-* Luck * Probability 
+    * [[Dash/Levitate Accessible]] Room below Darling Office
+    * [Official ‐ Darling: Underhill Disagreement](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Darling%3A-Underhill-Disagreement)
+    * [Presentations ‐ Large Scale HRA](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Large-Scale-HRA)
+    * 1 Box
+    * [[Mold Access]] [Items ‐ Hammer Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Hammer-Procedures)
+    * [[Mold Access]] [Secret #11](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2311), 1 Box
+* Luck & Probability 
     * [[Story Block]] Marshall given, door unlock 
     * [[Level 5 Access]] Door - [[Luck Puzzle]]
 * Ritual Division
@@ -301,7 +307,7 @@
     * Activate P6 Breach Panel
     * Shortcut Security Locks, 1  Box
     * [[Shelter]] 1 Box
-* Oceanview (Painting Rotate 
+* Oceanview (Painting Rotate) 
 * Panopticon Entrance & Floor 1
     * [Items ‐ Thermos Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Thermos-Procedures)
     * [Control Point ‐ Panopticon]
@@ -332,6 +338,9 @@
     * [Put a Record On](https://github.com/JernAndrews/Control-Archipelago/wiki/Put-a-Record-On)
     * [[Level 6 Keycard]]
     * [Recordings ‐ Salvador: Security Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Salvador%3A-Security-Order)
+
+# Backtrack Post Levitate
+
 * Post-Levitate Executive Sector
     * [[Level 3 Access]] 1 Box
     * [[Jukebox Access]]
@@ -352,6 +361,38 @@
     * [[Title Card]]
     * FUCK THIS PLACE
     * LIKE FUCK THIS There's likely shit here, but fuck it
+* Central Research (Normal)
+    * 1 Box
+    * Lab 79 - [Secret #12](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2312), 1 Box
+    * Vent in Pipe Room Outside HRA Lab, 1 Box, [Items ‐ Rubber Duck Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Rubber-Duck-Procedures)
+* [Mold Removal](https://github.com/JernAndrews/Control-Archipelago/wiki/Mold-Removal)
+    * Central Research
+        * [Secret #10](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2310), 
+        * Lower Bathroom in Central Research
+        * Lab 1 
+    * Parapsychology
+        * Extrasensory Lab
+        * Astral Exhibition
+        * Parakineseology
+    * Ritual Division
+        * Bathroom Outside Luck & Probability
+        * Synchronicity Lab
+        * Ritual Offices
+    * 
+    * 
+    * 
+    * 
+* Mirror Testing (Level 6 Access)
+    * [Self-Reflection](https://github.com/JernAndrews/Control-Archipelago/wiki/Self-Reflection)
+    * [[Control Point - Mirror Testing]]
+    * [Research ‐ Mirror Altered Item](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Mirror-Altered-Item)
+    * [Recordings ‐ Mirror Debrief](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Mirror-Debrief)
+    * [Research ‐ Mirror Containment](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Mirror-Containment)
+    * [[Mirror Puzzle]]
+    * [[Mirrored Box Puzzle]]
+    * [Recordings ‐ feirbeD rorriM](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-feirbeD-rorriM)
+    * [Items ‐ Mirror Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mirror-Procedures)
+    * [[Outfit - Asynchronous]]
 * Central Research (Mold Area)
     * 5 Box 
     * Mission Update: [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
@@ -375,7 +416,7 @@
     * 1 Box
     * Astral Plane Former Fight
     * [Board ‐ Former](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Former)
-    * Refridgerator DOc
+    * [Items ‐ Refrigerator Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Refrigerator-Supplement)
     * Start [Langston's Runaways](https://github.com/JernAndrews/Control-Archipelago/wiki/Langston%27s-Runaways)
 * Archives
     * [Non-Official ‐ Book Club: Phillip](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Book-Club%3A-Phillip)
@@ -387,6 +428,9 @@
     * [Reports ‐ Altered Item Behavior Changes](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Altered-Item-Behavior-Changes)
     * [Reports ‐ Panopticon Methods Proposal](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Panopticon-Methods-Proposal)
 DEAL WITH BOARD COUNTERMEASURES
+
+# Back to Main Mission
+
 * Logistics, P6
     * [Secret #15](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2315)
     * 2 Box
@@ -395,6 +439,80 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Items ‐ Mirror Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mirror-Supplement)
 * Prime Candidate Program
     * [[Title Card]]
+    * [Events ‐ Bright Falls Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Bright-Falls-Supplement)
+    * 2 Box
+    * [[Shelter]] 1 Box
+    * [[Story Block Door]]
+* Closed Cases 
+    * [Threshold Kids ‐ You and Your Special Powers](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-You-and-Your-Special-Powers)
+    * [Events ‐ Bright Falls Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Bright-Falls-Summary)
+* P6
+    * [Presentations ‐ Ordinary](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Ordinary)
+    * [Reports ‐ Dylan Faden Transcript](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Dylan-Faden-Transcript)
+    * [Reports ‐ P6 Victim Autopsy](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-P6-Victim-Autopsy)
+* P7
+    * Mission Update - possible trigger by Whiteboard [The Face of the Enemy](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Face-of-the-Enemy)
+    * [Reports ‐ Jesse Faden Movement Tracking](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Jesse-Faden-Movement-Tracking)
+    * [[Outfit]]
+    * [Interviews ‐ Jesse Therapy: Slide Projector](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Jesse-Therapy%3A-Slide-Projector)
+    * 1 Box
+    * [[Story Block Door]]
+    * Shortcut Prime Candidate Program Main Room
+* Turntable Entrance/Transit Corridor
+    * 2 Box
+    * [Non-Official ‐ Work Chat: Dead Dog](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Work-Chat%3A-Dead-Dog)
+    * [Reports ‐ Willow AWE Shipping Manifest](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Willow-AWE-Shipping-Manifest)
+    * [[Story Block Door]] - Elevator?
+    * [Control Point ‐ Transit Corridor](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Transit-Corridor)
+    * [[Level 6 Access]] Mold Block - 2 Box 
+    * [Secret #19](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2319) - 2 Box, 
+    * [Items ‐ Typewritten Page Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Typewritten-Page-Supplement)
+* Turntable 
+    * [[Title Card]]
+    * Can Enemies be spawned, chase mode with astral spikes?
+    * 2 Box
+    * [Non-Official ‐ Work Chat: Teeth](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Work-Chat%3A-Teeth)
+    * Shortcut Back out to Turntable
+    * [[Story Block Door]] - Turntable rotate?
+    * [[Story Block Door]] - Ordinary Dump Site
+    * [[Story Block Door]] - Sterling AWE
+* Transit Corridor North
+    * 2 Box, 
+    * Painting Melee/Launch - 1 Box
+    * Painting Melee/Launch - 2 Box
+* Transit Corridor North 2nd Floor
+    * [[Power Puzzle]] 4 Available, 3 Needed
+    * 2 Box
+    * [Reports ‐ Airplane Evaluation Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Airplane-Evaluation-Order)
+    * [[Story Block Door]]
+    * [Research ‐ Ordinary AWE Stage 1.A](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-1.A)
+    * [Overnight ‐ America Overnight Ep. 349](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-349)
+    * [Events ‐ Ordinary Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Ordinary-Summary)
+    * [Presentations ‐ Altered World Events](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Altered-World-Events)
+    * [Research ‐ Ordinary AWE Stage 4.A](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-4.A)
+    * [Research ‐ Ordinary AWE Stage 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-2)
+    * [Interviews ‐ Dylan Evaluation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Dylan-Evaluation)
+    * [[Control Point ‐ Ordinary AWE]]
+    * [Research ‐ Ordinary AWE Stage 1.B](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-1.B)
+    * [Research ‐ Ordinary AWE Stage 4.B](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-4.B)
+* Ordinary AWE
+    * 3 Box
+    * [Research ‐ Ordinary AWE Stage 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ordinary-AWE-Stage-3)
+    * [Interviews ‐ Jesse Therapy: Polaris](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Jesse-Therapy%3A-Polaris)
+    * [Events ‐ Ordinary Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Ordinary-Supplement)
+* Ordinary Dump
+    * [Official ‐ Dump Cessation of Work Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Dump-Cessation-of-Work-Order)
+    * [Items ‐ Globe Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Globe-Supplement)
+    * 2 Box
+    * Check if enemy spawns can be controlled for a Hissless run?
+    * [Research ‐ Album Cover](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Album-Cover)
+    * Mission Complete [The Face of the Enemy](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Face-of-the-Enemy)
+    * Mission Start [Finnish Tango](https://github.com/JernAndrews/Control-Archipelago/wiki/Finnish-Tango)
+    * Shortcut - Turntable
+* Dimensional Research
+    * [[Control Point - Ashtray Maze]]
+    * Gun Form Restrictions?
+    * [Board ‐ Dissent](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Dissent)
     * 
     * 
     * 
@@ -441,9 +559,3 @@ DEAL WITH BOARD COUNTERMEASURES
     * 
     * 
     * 
-    * 
-    * 
-    * 
-
-
-
