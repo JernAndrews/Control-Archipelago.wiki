@@ -325,8 +325,11 @@
     * [Secret #17](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2317)
     * [Items ‐ Paper Lantern Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Paper-Lantern-Supplement)
     * [Items ‐ Post Box Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Post-Box-Procedures)
-* Panopticon Floor 5 + P6 Cell
-    * 3 Box
+* Panopticon Floor 4/5 + P6 Cell
+    * 5 Box
+    * [Secret #18](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2318)
+[Items ‐ Typewritten Page Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Typewritten-Page-Procedures)
+    * [Items ‐ Pram Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Pram-Supplement)
     * [Board ‐ Control Points (Board)](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Control-Points-%28Board%29)
     * [[Level 6 Access]]
     * [Reports ‐ Dylan Faden Observation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Dylan-Faden-Observation)
@@ -359,8 +362,8 @@
     * Mail Room 1 Box
 * The Formation
     * [[Title Card]]
-    * FUCK THIS PLACE
-    * LIKE FUCK THIS There's likely shit here, but fuck it
+    * [Put a Record On](https://github.com/JernAndrews/Control-Archipelago/wiki/Put-a-Record-On)
+    * [OoP ‐ Jukebox](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Jukebox)
 * Central Research (Normal)
     * 1 Box
     * Lab 79 - [Secret #12](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2312), 1 Box
@@ -378,10 +381,30 @@
         * Bathroom Outside Luck & Probability
         * Synchronicity Lab
         * Ritual Offices
+* Medical Wing
+    * [[Level 6 Access]] [[Mold Access]] - 2 Box
+    * [[Level 6 Access]] - 2 Box, [Recordings ‐ Medical Examination](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Medical-Examination)
+
+* [Langston's Runaways](https://github.com/JernAndrews/Control-Archipelago/wiki/Langston%27s-Runaways)
+    * [Items ‐ Letters Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Letters-Procedures)
+    * [Items ‐ Paper Lantern Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Paper-Lantern-Procedures)
+    * [Items ‐ Hand Chair Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Hand-Chair-Procedures)
+    * [Items ‐ Traffic Light Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Traffic-Light-Procedures)
+    * [Items ‐ Pink Flamingo Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Pink-Flamingo-Procedures)
+    * [Items ‐ Mannequin Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mannequin-Procedures)
+* [Old Friends](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Friends)
+* NSC Coolant Pumps
+    * 2 Box
     * 
     * 
     * 
     * 
+    * 
+    * 
+* Quarry 
+    * 2 Box
+    * [Official ‐ No Smoking Reminder](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-No-Smoking-Reminder)
+    * [[Story Block Door]]
 * Mirror Testing (Level 6 Access)
     * [Self-Reflection](https://github.com/JernAndrews/Control-Archipelago/wiki/Self-Reflection)
     * [[Control Point - Mirror Testing]]
@@ -408,7 +431,7 @@
 * Sealed Threshold
     * [Reports ‐ Sealed Threshold Account](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Sealed-Threshold-Account)
     * [[Control Point ‐ Sealed Threshold Atrium]]
-    * 3 Box
+    * 4 Box
     * Complete [The Enemy Within](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Enemy-Within)
     * [Items ‐ Anchor Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Anchor-Procedures)
 * Fridge Duty
@@ -513,6 +536,85 @@ DEAL WITH BOARD COUNTERMEASURES
     * [[Control Point - Ashtray Maze]]
     * Gun Form Restrictions?
     * [Board ‐ Dissent](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Dissent)
+
+# Alan Wake DLC (Investigations)
+* Sector Head Office
+    * Launch Required
+    * [Wake ‐ Faden Rides the Elevator](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-Faden-Rides-the-Elevator)
+    * [Official ‐ Missing Agents](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Missing-Agents)
+    * [Reports ‐ Darling Investigation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Darling-Investigation) (A
+    * [Official ‐ Casey Inquiry](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Casey-Inquiry)
+    * [Official ‐ Cauldron Lake Update](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Cauldron-Lake-Update)
+    * [Official ‐ Resignation Letter](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Resignation-Letter)
+    * [Items ‐ Tractor Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Tractor-Supplement)
+    * [Non-Official ‐ Keystone Inspection](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Keystone-Inspection)
+    * [Items ‐ Tractor Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Tractor-Procedures)
+    * [Reports ‐ Ethics Investigation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Ethics-Investigation)
+    * [Reports ‐ Underhill Background](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Underhill-Background)
+    * [Reports ‐ Director Investigation](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Director-Investigation)
+    * [Official ‐ Trench: Official Warning](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Trench%3A-Official-Warning)
+    * [Non-Official ‐ Staffing Issue](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Staffing-Issue)
+    * [Reports ‐ Specimen Escape Assessment](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Specimen-Escape-Assessment)
+    * [Reports ‐ Blessed Organization](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Blessed-Organization)
+    * 1 Box
+    * [[Control Point - Sealed Firebreak]]
+* Oceanview/Sealed Firebreak
+    * [[Cutscene]]
+    * [Wake ‐ Hartman's Final Act](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-Hartman%27s-Final-Act)
+    * Only acts as shortcut, maybe find a bypass?
+    * Dash or Levitate
+* Abandoned Offices
+    * [[Title Card]]
+    * 2 Box, Shelter - 1 Box
+    * [[Control Point - Abandoned Offices]]
+    * [Dead Letters ‐ Foot Gossip](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Foot-Gossip)
+    * [Reports ‐ Hartman Arrest](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Hartman-Arrest)
+    * [Secret #1 AWE (expansion)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%231-AWE-%28expansion%29), 1 Box
+* Service Tunnel (Launch Required)
+    * (Mold Required) Side Room, 1 Box
+    * [[Control Point - Operations Corridor]]
+* Operations Center
+    * [Wake ‐ The Third Thing](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-The-Third-Thing)
+    * [Hiss Research ‐ Hiss Ranger (Airborne)](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Ranger-%28Airborne%29)
+    * [Reports ‐ Black Market](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Black-Market)
+    * [Reports ‐ NASA Cooperation Review](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-NASA-Cooperation-Review)
+    * Mission Start [Another Fine Mess: Burn the Dark](https://github.com/JernAndrews/Control-Archipelago/wiki/Another-Fine-Mess%3A-Burn-the-Dark)
+    * Mission Start [Another Fine Mess: Clear the Mold](https://github.com/JernAndrews/Control-Archipelago/wiki/Another-Fine-Mess%3A-Clear-the-Mold)
+    * Mission Start [Another Fine Mess: Nourish the Plants](https://github.com/JernAndrews/Control-Archipelago/wiki/Another-Fine-Mess%3A-Nourish-the-Plants)
+    * [Non-Official ‐ Interrogation Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Interrogation-Complaint)
+    * [Recordings ‐ Motel Observation](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Motel-Observation)
+    * [Recordings ‐ FBC Reminder: Billable Hours](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-FBC-Reminder%3A-Billable-Hours)
+    * 1 Box
+    * [Events ‐ Eagle Limited Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Eagle-Limited-Summary)
+    * [Research ‐ The Shadow](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-The-Shadow)
+    * [Recordings ‐ Dr. Hartman's Notes: The Darkness](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Dr.-Hartman%27s-Notes%3A-The-Darkness)
+* Active Investigations
+    * [Reports ‐ Hartman Background](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Hartman-Background)
+    * [SHÜM](https://github.com/JernAndrews/Control-Archipelago/wiki/SH%C3%9CM)
+    * [Research ‐ Night Springs Screenplay Pg. 1](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Night-Springs-Screenplay-Pg.-1)
+    * 1 Box
+    * [Items ‐ Vending Machine Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Vending-Machine-Procedures)
+    * [Interviews ‐ Langston Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Langston-Interrogation)
+    * [Reports ‐ Door Appearance](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Door-Appearance)
+    * [Interviews ‐ Brian Hennerman Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Brian-Hennerman-Interrogation)
+    * [The Third Thing](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Third-Thing)
+* 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
     * 
     * 
     * 
