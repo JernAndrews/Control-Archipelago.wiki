@@ -395,6 +395,7 @@
 * [Old Friends](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Friends)
 * NSC Coolant Pumps
     * 2 Box
+* 
     * 
     * 
     * 
@@ -598,60 +599,73 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Reports ‐ Door Appearance](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Door-Appearance)
     * [Interviews ‐ Brian Hennerman Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Brian-Hennerman-Interrogation)
     * [The Third Thing](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Third-Thing)
-* 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+* Fra Mauro AWE
+    * [[Control Point - Fra Mauro AWE Entrance]]
+    * 2 Box
+    * [Items ‐ Arcade Cabinets Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Arcade-Cabinets-Procedures)
+* Transit Terminal
+    * [[Control Point - Transit Terminal]]
+    * [Secret #2 AWE (expansion)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%232-AWE-%28expansion%29)
+    * [[Lightbox Puzzle]]
+* Lower Access
+    * 3 Box
+    * [Dead Letters ‐ Actor For Hire](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Actor-For-Hire)
+    * [[Control Point - Lower Access]]
+    * [Interviews ‐ Fra Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Fra-Interrogation)
+* Shifted Offices
+    * [Secret #4 AWE (expansion)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%234-AWE-%28expansion%29) 1 Box
+    * [Music ‐ Langston: Freestyle](https://github.com/JernAndrews/Control-Archipelago/wiki/Music-%E2%80%90-Langston%3A-Freestyle)
+    * 3 Box
+    * [[Control Point - AWE Loading Bay]]
+    * [Research ‐ Shaded Hartman](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Shaded-Hartman)
+    * [Non-Official ‐ Chain Letter](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Chain-Letter)
+    * [Return to Sender](https://github.com/JernAndrews/Control-Archipelago/wiki/Return-to-Sender), 1 Box
+    * [Music ‐ Langston: Me and You](https://github.com/JernAndrews/Control-Archipelago/wiki/Music-%E2%80%90-Langston%3A-Me-and-You)
+* AWE Loading Bay
+    * [Research ‐ Night Springs Screenplay Pg. 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Night-Springs-Screenplay-Pg.-3)
+    * 2 Box
+* Fra Maure AWE
+    * [[Control Point - Fra Maure AWE]]
+    * Mission Start [Gerbil Took the Top Head](https://github.com/JernAndrews/Control-Archipelago/wiki/Gerbil-Took-the-Top-Head)
+    * 1 Box
+    * [Events ‐ Fra Mauro Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Fra-Mauro-Supplement)
+    * [Events ‐ Fra Mauro Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Fra-Mauro-Summary)
+* Service Ducts
+    * 1 Box
+* Turntable
+    * [[Control Point - Eagle Limited AWE Entrance]]
+    * 5 Box
+    * [[Control Point - Turntable]]
+* Utility Corridor
+    * [Dead Letters ‐ Brain Missing](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Brain-Missing)
+    * 1 Box
+* A/C Systems/Service Vents
+    * [Research ‐ Night Springs Screenplay Pg. 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Night-Springs-Screenplay-Pg.-2)
+    * 4 Box
+    * [[Light Box Puzzle]]
+    * [Recordings ‐ FBC Reminder: Law of Three](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-FBC-Reminder%3A-Law-of-Three)
+    * [[Control Point - Eagle Limited AWE]]
+* Eagle Limited AWE
+    * [Dead in its Tracks](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-in-its-Tracks)
+    * [[Train Puzzle]]
+    * [Items ‐ Train Car Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Train-Car-Procedures)
+    * [Non-Official ‐ Ahti Postcard](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Ahti-Postcard)
+    * 2 Box
+    * [Events ‐ Eagle Limited Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Eagle-Limited-Supplement)
+* Shifted Passageway
+    * [Reports ‐ Shaded Specimen Captured](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Shaded-Specimen-Captured)
+    * [Reports ‐ Employee Misdemeanor](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Employee-Misdemeanor)
+    * 2 Box
+    * [Secret #5 AWE (expansion)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%235-AWE-%28expansion%29)
+    * [Wake ‐ Valhalla Nursing Home](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-Valhalla-Nursing-Home)
+    * [Non-Official ‐ Motel Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Motel-Complaint)
+    * [[Control Point - AWE Transit Bay]]
+* AWE Transit Bay
+    * Shortcut to Turntable
+    * 2 Box
+* Bright Falls AWE
+    * [Wake ‐ On Writing the Manuscript](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-On-Writing-the-Manuscript)
+    * [Interviews ‐ Dr. Hartman Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Dr.-Hartman-Interrogation)
     * 
     * 
     * 
