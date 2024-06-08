@@ -395,13 +395,6 @@
 * [Old Friends](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Friends)
 * NSC Coolant Pumps
     * 2 Box
-* 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
 * Quarry 
     * 2 Box
     * [Official ‐ No Smoking Reminder](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-No-Smoking-Reminder)
@@ -537,6 +530,95 @@ DEAL WITH BOARD COUNTERMEASURES
     * [[Control Point - Ashtray Maze]]
     * Gun Form Restrictions?
     * [Board ‐ Dissent](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Dissent)
+* [[Level 5 Access]] Luck & Probability
+    * [Research ‐ Lucky Item Manifest](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Lucky-Item-Manifest)
+    * [[Luck Puzzle]]
+* Janitor's Office
+    * [What a Mess: Clear the Clog](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Clear-the-Clog)
+    * [Items ‐ Water Cooler Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Water-Cooler-Procedures)
+    * 2 Box
+    * [What a Mess: Clear the Mold](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Clear-the-Mold), 1 Box
+    * [What a Mess: Even More Mold](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Even-More-Mold)
+    * [What a Mess: Talk to the Plants](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Talk-to-the-Plants)
+    * [Research ‐ Ahti's Cabin](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ahti%27s-Cabin)
+    * [What a Mess: Take a Break](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Take-a-Break)
+* Return to Quarry
+    * [[Control Point - Black Rock Quarry]]
+    * [Events ‐ Albany Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Albany-Summary)
+* Restricted Access 
+    * [Events ‐ Albany Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Albany-Supplement)
+    * [Music ‐ Sankarin Tango (Hero's Tango)](https://github.com/JernAndrews/Control-Archipelago/wiki/Music-%E2%80%90-Sankarin-Tango-%28Hero%27s-Tango%29)
+    * [Items ‐ Plastic Tree Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Plastic-Tree-Supplement)
+    * Mission Complete [Finnish Tango](https://github.com/JernAndrews/Control-Archipelago/wiki/Finnish-Tango)
+    * Mission Start [Polaris](https://github.com/JernAndrews/Control-Archipelago/wiki/Polaris)
+    * [Board ‐ Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Foundation)
+* Ashtray Maze
+    * [Trench ‐ Slidescape-36 (Hotline)](https://github.com/JernAndrews/Control-Archipelago/wiki/Trench-%E2%80%90-Slidescape-36-%28Hotline%29)
+    * [Music ‐ Old Gods of Asgard: Take Control](https://github.com/JernAndrews/Control-Archipelago/wiki/Music-%E2%80%90-Old-Gods-of-Asgard%3A-Take-Control)
+    * [OoP ‐ Ashtray and Cigarette](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Ashtray-and-Cigarette)
+* Dimensional Research
+    * [[Title Card]]
+    * [Non-Official ‐ Janitor Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Janitor-Complaint)
+    * [Non-Official ‐ Sand Memo](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Sand-Memo)
+    * [[Control Point - Dimensional Research]]
+    * [[Cutscene]]
+    * [Presentations ‐ Slidescape-36 (Multimedia)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Slidescape-36-%28Multimedia%29)
+    * [Research ‐ Slide Projector Tests](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Slide-Projector-Tests)
+    * [Research ‐ Hedron Containment](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Hedron-Containment)
+    * [Presentations ‐ Hedron](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Hedron)
+    * [Presentations ‐ Final Message](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Final-Message)
+* Hedron Chamber
+    * [[Cutscene]] 
+    * [[Office Hell]]
+    * [[Cutscene]]
+    * [Presentations ‐ Dyna-mite](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Dyna-mite)
+    * Mission Start [Take Control](https://github.com/JernAndrews/Control-Archipelago/wiki/Take-Control)
+* Nostalgia Dept
+    * [[Endgame Fight]]
+    * [[Cutscene]]
+    * [OoP ‐ Slide Projector](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Slide-Projector)
+    * Mission Start [The Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Foundation)
+* Starting Foundation (Executive)
+    * [Research ‐ The Formation](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-The-Formation)
+    * [Hiss Research ‐ Variance in Alterations](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Variance-in-Alterations)
+* Sterling AWE
+    * [Mr. Tommasi](https://github.com/JernAndrews/Control-Archipelago/wiki/Mr.-Tommasi)
+    * [Events ‐ Sterling Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Sterling-Summary)
+    * 3 Box
+    * [Events ‐ Sterling Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Sterling-Supplement)
+    * [Overnight ‐ America Overnight Ep. 356](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-356)
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
 
 # Alan Wake DLC (Investigations)
 * Sector Head Office
@@ -666,12 +748,15 @@ DEAL WITH BOARD COUNTERMEASURES
 * Bright Falls AWE
     * [Wake ‐ On Writing the Manuscript](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-On-Writing-the-Manuscript)
     * [Interviews ‐ Dr. Hartman Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Dr.-Hartman-Interrogation)
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+    * [Wake ‐ On Writing the Manuscript](https://github.com/JernAndrews/Control-Archipelago/wiki/Wake-%E2%80%90-On-Writing-the-Manuscript)
+    * [[Title Card]]
+    * [Reports ‐ Alice Wake Interview](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Alice-Wake-Interview)
+    * [Events ‐ Bright Falls (1976) Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Bright-Falls-%281976%29-Summary)
+    * [Research ‐ Wake Photograph](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Wake-Photograph)
+    * [Reports ‐ Wake Evidence](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Wake-Evidence)
+    * [Events ‐ Bright Falls (1976) Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Bright-Falls-%281976%29-Supplement)
+    * [Recordings ‐ Dr. Hartman's Notes: Next Steps](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Dr.-Hartman%27s-Notes%3A-Next-Steps)
+    * 3 Box
+    * [[Cutscene]]
+* [SHÜM](https://github.com/JernAndrews/Control-Archipelago/wiki/SH%C3%9CM)
+    * [Items ‐ Arcade Cabinets Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Arcade-Cabinets-Supplement)
