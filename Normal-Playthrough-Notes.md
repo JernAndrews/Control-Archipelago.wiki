@@ -591,20 +591,34 @@ DEAL WITH BOARD COUNTERMEASURES
 # The Foundation DLC
     * [[Title Card]]
     * [Ash ‐ Log 1: Discovery](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-1%3A-Discovery)
-    * [[Crystal B Access]] Door to North
+    * [[Fracture Access]] Door to North
     * [Marshall ‐ The Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-The-Foundation)
     * [[Dash or Levitate]] Path to West
     * [[Control Point - Cave System]]
+    * [Research ‐ Cave Paintings](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Cave-Paintings)
     * 1 Box
     * [[Fracture Access]] 1 Box
     * [[Story Block Door]] Door to East towards Deep Cavern
+    * [[Shape Access]] South, 1 Box, [[Fracture Access]] 1 Box
     * [[Shape Access]] Upper Sections
+* Gamma North [[Fracture Access]]
+    * [Astral Research ‐ Astral Spike (Astral Research)](https://github.com/JernAndrews/Control-Archipelago/wiki/Astral-Research-%E2%80%90-Field-Research%3A-Astral-Spike)
+    * [Marshall ‐ Out of Options](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-Out-of-Options)
+    * [Non-Official ‐ Adventure Accepted](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Adventure-Accepted)
+    * 1 Box
+    * [Ash ‐ Log 4: The ID](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-4%3A-The-ID)
+    * [[Shortcut]] Back to Cave System Control Point
+* Cave System 2nd Floor
+    * [[Control Point - Cave Bridge]], 1 Box
+    * [Secret #4 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%234-%28The-Foundation%29)
+    * 3 Box
+    * Path to Deep Cavern
 * Cave System
     * [Hiss Research ‐ Hiss Sharpened](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Sharpened)
     * [Non-Official ‐ Relocation Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Relocation-Order)
     * [Official ‐ Foundation Accident](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Foundation-Accident)
     * 1 Box
-    * [[Fracture Access]]
+    * [[Fracture Access]], 1 Box
 * Cave Bleed
     * [Astral Research ‐ Astral Copy](https://github.com/JernAndrews/Control-Archipelago/wiki/Astral-Research-%E2%80%90-Field-Research%3A-Astral-Copy)
 * Crossroads
@@ -631,12 +645,12 @@ DEAL WITH BOARD COUNTERMEASURES
     * [[Levitate Required]] [[Shape Required]]
     * Reach the Warehouse - [The Nail](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Nail)
 * Warehouse Path
-    * [[Fracture Required]], Shortcut
+    * [[Fracture Required]], 1 Box
     * [[Melee or Launch Required]]
 * Warehouse
     * [[Title Card]]
     * [[Control Point - Warehouse]]
-    * (West Side) [[Fracture Required]]
+    * (West Side) [[Fracture Required]], 1 Box
     * (Lab 1) 1 Box, [Research ‐ History of the Oldest House](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-History-of-the-Oldest-House)
     * (Lab 3) 1 Box, [Research ‐ Pyramidic Geometry](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Pyramidic-Geometry), [[Old ID Badge]]
     * [[Story Block Door]] Basement
@@ -648,9 +662,106 @@ DEAL WITH BOARD COUNTERMEASURES
     * 3 Box
     * [Reports ‐ Power Cores](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Power-Cores)
     * [Ash ‐ Log 5: Pyramids](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-5%3A-Pyramids)
-    * [[Fracture Required]], 1 Box?
+    * [[Fracture Required]], 2 Box
     * [[Control Point - Warehouse Tunnel]]
+    * [Secret #5 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%235-%28The-Foundation%29), [Official ‐ Northmoor: Medical Results](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Northmoor%3A-Medical-Results)
+    * (Level 2.5) 1 Box, [[Old ID Badge]], [Events ‐ Meteor Hill Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Meteor-Hill-Summary)
     * [Marshall ‐ Becoming Director](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-Becoming-Director)
+    * [[Fracture Required]], 1 Box
+    * [Events ‐ Meteor Hill Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Meteor-Hill-Supplement)
+    * (Level 4) 1 Box
+    * [[Control Point - Warehouse Rise]]
+    * (level 4.5) 2 Box, [Research ‐ Foundation Etchings](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Foundation-Etchings)
+    * (level 5) 1 Box
+    * (level 6) 1 Box
+    * [Secret #6 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%236-%28The-Foundation%29)
+    * [[Control Point - Upper Warehouse]]
+    * [[Title Card]]??
+    * [[Astral Plane Puzzle]]
+* Chasm via Cave System (w/ Shape)
+    * [Items ‐ VHS Tape Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-VHS-Tape-Supplement) (
+    * [[Story Block Door]]
+    * [[Fracture Required]]
+* Crossroads Return (w/ Emily)
+    * Mission Start [Pope's Collection](https://github.com/JernAndrews/Control-Archipelago/wiki/Pope%27s-Collection)
+    * Secret Lab Key Access, Final ID Card
+    * [[ID Card Puzzle]]
+    * [Official ‐ Ash: Request Denied](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Ash%3A-Request-Denied)
+* Basement Lab
+    * 2 Box
+    * [Official ‐ Northmoor: Final Warning](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Northmoor%3A-Final-Warning)
+    * Mission Complete [Pope's Collection](https://github.com/JernAndrews/Control-Archipelago/wiki/Pope%27s-Collection)
+* Fractured Cavern [[Shape Required]]
+    * 1 Box
+    * [[Fracture Required]] 1 Box
+* Collapsed Department 
+    * [[Title Card]]
+    * [[Control Point - Collapsed Department]]
+    * [Non-Official ‐ Shift Account Pt. 1](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Shift-Account-Pt.-1)
+    * [[Shortcut]] Back to Control Point
+    * [Events ‐ Kyiv Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Kyiv-Summary)
+    * 1 Box
+* Data Entry and Filing
+    * [Secret #7 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%237-%28The-Foundation%29),1 Box
+    * [Overnight ‐ America Overnight Ep. 367](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-367)
+    * [Secret #8 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%238-%28The-Foundation%29), 1 Box
+    * [Dead Letters ‐ Computer Program](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Computer-Program)
+    * 1 Box
+    * Neko puzzle after Astral Collision Block
+* Evaluation Hall
+    * 2 Box
+    * [[Fractured Required]] 1 Box
+    * [[Control Point - Transit Access]]
+    * [[Shelter]] [[Fracture Required]] 1 Box
+    * [[Shortcut]] Back to Firebreak
+    * [Events ‐ Kyiv Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Kyiv-Supplement)
+    * [Overnight ‐ America Overnight Ep. 382](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-382)
+    * [Non-Official ‐ Shift Account Pt. 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Shift-Account-Pt.-2)
+    * [Secret #9 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%239-%28The-Foundation%29), 1 Box
+    * [[Power Core Puzzle]]
+* Transit Access
+    * [[Shortcut]] Back to Power Room, [[Fracture Required]] 1 Box
+    * Mission [Jesse Faden starring in "Swift Platform"](https://github.com/JernAndrews/Control-Archipelago/wiki/Jesse-Faden-starring-in-%22Swift-Platform%22)
+    * [Items ‐ Movie Camera Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Movie-Camera-Procedures)
+    * [Secret #10 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2310-%28The-Foundation%29), 1 Box
+    * [Dead Letters ‐ New Language](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-New-Language)
+    * [[Fracture Required]], 1 Box, [Brian's Movie Den Ep. 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Brian%27s-Movie-Den-Ep.-3)
+    * [Items ‐ Movie Camera Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Movie-Camera-Supplement)
+    * 2 Box
+    * [Non-Official ‐ Shift Account Pt. 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Shift-Account-Pt.-3)
+    * [Marshall ‐ End of the World](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-End-of-the-World)
+    * [[Astral Plane Puzzle]] [[Fracture/Shape Acquired]]
+    * 
+
+## Fracture Path [[Levitate Required]]
+* Canyon Rim/Astral Collision
+    * 7 Box
+    * [[Title Card]]
+    * [Dead Letters ‐ Were-Everything](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Were-Everything)
+    * [Items ‐ Maneki-neko Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Maneki-neko-Procedures)
+    * Box for Bathroom in Collapsed Dept
+    * [Secret #2 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%232-%28The-Foundation%29), 1 Box
+    * [Recordings ‐ FBC Reminder: Windows](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-FBC-Reminder%3A-Windows)
+    * [[Control Point - Astral Collision]]
+* Left Path
+    * [[Block Puzzles]]
+    * [[Control Point - Astral Platform PW]]
+    * 1 Box
+    * [Reports ‐ America Overnight Fatality](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-America-Overnight-Fatality)
+    * [[Control Point - Astral Tower PW]]
+* Right Path
+    * [[Control Point - Astral Platform PE]]
+    * [[Block Puzzles]]
+    * [Astral Research ‐ Astral Mimic](https://github.com/JernAndrews/Control-Archipelago/wiki/Astral-Research-%E2%80%90-Field-Research%3A-Astral-Mimic)
+    * 3 Box
+    * [Dead Letters ‐ Green](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Green)
+    * [Secret #3 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%233-%28The-Foundation%29)
+    * [Threshold Kids ‐ Rejected Episode](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-Rejected-Episode)
+    * [[Control Point - Astral Tower PE]]
+    * [Ash ‐ Log 6: Departure](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-6%3A-Departure)
+* Center Path
+    * [[Astral Plane Puzzle]
+* Deep Cavern
     * 
     * 
     * 
@@ -659,8 +770,16 @@ DEAL WITH BOARD COUNTERMEASURES
     * 
     * 
     * 
-## Fracture Path
-    *??
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+
 
     * 
     * 
