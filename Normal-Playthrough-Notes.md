@@ -587,6 +587,70 @@ DEAL WITH BOARD COUNTERMEASURES
     * 3 Box
     * [Events ‐ Sterling Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Sterling-Supplement)
     * [Overnight ‐ America Overnight Ep. 356](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-356)
+
+# The Foundation DLC
+    * [[Title Card]]
+    * [Ash ‐ Log 1: Discovery](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-1%3A-Discovery)
+    * [[Crystal B Access]] Door to North
+    * [Marshall ‐ The Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-The-Foundation)
+    * [[Dash or Levitate]] Path to West
+    * [[Control Point - Cave System]]
+    * 1 Box
+    * [[Fracture Access]] 1 Box
+    * [[Story Block Door]] Door to East towards Deep Cavern
+    * [[Shape Access]] Upper Sections
+* Cave System
+    * [Hiss Research ‐ Hiss Sharpened](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Sharpened)
+    * [Non-Official ‐ Relocation Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Relocation-Order)
+    * [Official ‐ Foundation Accident](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Foundation-Accident)
+    * 1 Box
+    * [[Fracture Access]]
+* Cave Bleed
+    * [Astral Research ‐ Astral Copy](https://github.com/JernAndrews/Control-Archipelago/wiki/Astral-Research-%E2%80%90-Field-Research%3A-Astral-Copy)
+* Crossroads
+    * [[Title Card]]
+    * [[Control Point - Crossroads]]
+
+## Shape Path
+    * [[Levitate Required]]
+
+## Fracture Path
+    *??
+
+## Either Path
+    * [Board ‐ Rituals (Hotline)](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Rituals-%28Hotline%29)
+    * [Ash ‐ Log 2: Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-2%3A-Foundation)
+    * [Research ‐ Leylines](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Leylines)
+    * 2 Box
+    * [Research ‐ Foundation Pillar](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Foundation-Pillar)
+    * [Official ‐ Unacceptable Behavior Memo](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Unacceptable-Behavior-Memo)
+    * [Secret #1 (The Foundation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%231-%28The-Foundation%29), Fake Box, Enemy Encounter
+
+## Shape Path
+* Crossroads
+    * [[Levitate Required]] [[Shape Required]]
+    * Reach the Warehouse - [The Nail](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Nail)
+* Warehouse Path
+    * [[Fracture Required]], Shortcut
+    * [[Melee or Launch Required]]
+* Warehouse
+    * [[Title Card]]
+    * [[Control Point - Warehouse]]
+    * (West Side) [[Fracture Required]]
+    * (Lab 1) 1 Box, [Research ‐ History of the Oldest House](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-History-of-the-Oldest-House)
+    * (Lab 3) 1 Box, [Research ‐ Pyramidic Geometry](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Pyramidic-Geometry), [[Old ID Badge]]
+    * [[Story Block Door]] Basement
+    * (Lab 4, Eastside), [[Old ID Badge]]
+    * 1 Box
+    * (Platform), [[Old ID Badge]]
+* (Warehouse Interior)
+    * [Ash ‐ Log 3: Work](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-3%3A-Work)
+    * 3 Box
+    * [Reports ‐ Power Cores](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Power-Cores)
+    * [Ash ‐ Log 5: Pyramids](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-5%3A-Pyramids)
+    * [[Fracture Required]], 1 Box?
+    * [[Control Point - Warehouse Tunnel]]
+    * [Marshall ‐ Becoming Director](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-Becoming-Director)
     * 
     * 
     * 
@@ -595,20 +659,9 @@ DEAL WITH BOARD COUNTERMEASURES
     * 
     * 
     * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+## Fracture Path
+    *??
+
     * 
     * 
     * 
