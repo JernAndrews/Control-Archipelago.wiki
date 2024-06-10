@@ -18,6 +18,8 @@
 * first high level enemy, account of gun/mod level? account for player level?
 * another half hotline
 * ((control point)) Central Executive - disable access??? (fast travel available) (outfits accessible)
+* [Research ‐ Technological Restrictions](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Technological-Restrictions)
+* [Research ‐ Collective Unconscious](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Collective-Unconscious)
 * west central door (inaccessible)
 * jukebox room (jukebox not accessible)
 * room across jukebox (level 3)
@@ -39,6 +41,7 @@
 * west central door (accessible)
 * 1 box, alcove door (level 1)
 * (next section)
+* [Events ‐ Havana Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Havana-Summary)
 * 1 box, 1 docs (final ending room, obv. can't be accessible) (levitate accessible) (dash accessible?) (research enemy)
 * shelter (mold-blocked) (accessible w/ death)
 * bathrooms - 1 docs, 1 box
@@ -68,6 +71,10 @@
 * [cutscene], 1 hotline
 * [cutscene]
 * [maintainence section], locked progress door, door (level 2), door (levitate accessible) (level 5), secret (levitate accessible)
+
+* [[Level 5 Access]], 1 Box, [Items ‐ Fan Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Fan-Procedures)
+
+
 * NSC Control Room, battle, ((control point)), locked progress door
 * 1 box (level 4), (mold accessible)
 * janitor office, locked progress door, 1 box, dash ability, carousel horse, door (level 2)
@@ -230,10 +237,13 @@
     * [Non-Official ‐ Underhill: Checking In](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Underhill%3A-Checking-In)
     * [Research ‐ Threshold Utility Counteressay](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Threshold-Utility-Counteressay)
 * Mold Area
-    * 6 Box
+    * 7 Box
     * [Items ‐ Pink Flamingo Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Pink-Flamingo-Supplement)
     * [Control Point ‐ Active Threshold](https://github.com/JernAndrews/Control-Archipelago/wiki/Control-Point-%E2%80%90-Active-Threshold)
-    * Levitate Backtrack
+    * [Items ‐ Balloon Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Balloon-Supplement)
+    * Levitate Backtrack, [Items ‐ Balloon Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Balloon-Supplement)
+    * [Items ‐ Hammer Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Hammer-Supplement)
+    * [Items ‐ Picnic Basket Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Picnic-Basket-Supplement)
     * [Items ‐ Picnic Basket Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Picnic-Basket-Procedures)
     * [Threshold Kids ‐ When You're Caught in a House Shift](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-When-You%27re-Caught-in-a-House-Shift)
     * Mission Update Wait - [Old Growth](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Growth)
@@ -266,7 +276,7 @@
     * [[Level 5 Access]] Exit
 * Backtrack Level 5 Door
     * 1 Box
-    * Levitate Section
+    * Levitate Section - [Items ‐ Surfboard Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Surfboard-Supplement)
     * Shortcut begin of Atlas Chamber
 * Over NSC rooms
     * Shortcut to Ventilation, 1 Box
@@ -302,6 +312,7 @@
     * Secret, 2 Box
 * Security
     * 3 Box
+    * [Presentations ‐ The Oldest House](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-The-Oldest-House), 1 Box
     * [[Level 6 Access]] Prime Candidate Program
     * [Items ‐ Globe Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Globe-Procedures)
     * Activate P6 Breach Panel
@@ -349,6 +360,8 @@
     * [[Jukebox Access]]
     * [Secret #1](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%231) 1 Box
     * [[Level 4 Access]] Post-It Room [Non-Official ‐ Sticky Note Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Sticky-Note-Complaint) 1 Box
+    * [Reports ‐ Pope's Promotion](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Pope%27s-Promotion)
+    * [Reports ‐ Television Proposal](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Television-Proposal)
     * Communications Corridor [[Level 1 Access]] Door 1 Box
     * Cafeteria 1 Box
     * Dead Letters 
@@ -364,6 +377,10 @@
     * [[Title Card]]
     * [Put a Record On](https://github.com/JernAndrews/Control-Archipelago/wiki/Put-a-Record-On)
     * [OoP ‐ Jukebox](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Jukebox)
+    * [Reports ‐ Investigation Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Investigation-Order)
+    * [Recordings ‐ Quarry Site Beta Log 1](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Quarry-Site-Beta-Log-1)
+    * [Recordings ‐ Quarry Site Beta Log 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Quarry-Site-Beta-Log-2)
+SOURCE LOST ON DEATH %
 * Central Research (Normal)
     * 1 Box
     * Lab 79 - [Secret #12](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2312), 1 Box
@@ -393,6 +410,14 @@
     * [Items ‐ Pink Flamingo Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Pink-Flamingo-Procedures)
     * [Items ‐ Mannequin Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mannequin-Procedures)
 * [Old Friends](https://github.com/JernAndrews/Control-Archipelago/wiki/Old-Friends)
+* NSC Power Plant
+    * 1 Box
+    * [Secret #7](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%237)
+    * [Items ‐ Surfboard Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Surfboard-Procedures)
+* Maintenance Access Corridor
+    * [Secret #4](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%234)
+    * [Overnight ‐ America Overnight Ep. 352](https://github.com/JernAndrews/Control-Archipelago/wiki/Overnight-%E2%80%90-America-Overnight-Ep.-352)
+    * 1 Box
 * NSC Coolant Pumps
     * 2 Box
 * Quarry 
@@ -407,6 +432,7 @@
     * [Research ‐ Mirror Containment](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Mirror-Containment)
     * [[Mirror Puzzle]]
     * [[Mirrored Box Puzzle]]
+    * [Threshold Kids ‐ Keeping Secrets](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-Keeping-Secrets)
     * [Recordings ‐ feirbeD rorriM](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-feirbeD-rorriM)
     * [Items ‐ Mirror Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mirror-Procedures)
     * [[Outfit - Asynchronous]]
@@ -416,6 +442,8 @@
     * [Items ‐ Balloon Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Balloon-Procedures)
     * [Recordings ‐ Threshold Log 1](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-1)
     * [Recordings ‐ Threshold Log 2](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-2)
+
+
     * [[Control Point ‐ Active Threshold Sublevel]]
     * [[Control Point ‐ The Pit]]
     * [Recordings ‐ Threshold Log 3](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Threshold-Log-3)
@@ -440,6 +468,7 @@
     * [[Shelter]] 1 Box
     * 6 Box
     * 1 Box/Fight/Bullshit
+    * [Threshold Kids ‐ Altered Items (Threshold Kids)](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-Altered-Items-%28Threshold-Kids%29)
     * [[Level 6 Access]] [Presentations ‐ Altered Items (Darling Presentation)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Altered-Items-%28Darling-Presentation%29)
     * Secret Area 2 Box
     * [Reports ‐ Altered Item Behavior Changes](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Altered-Item-Behavior-Changes)
@@ -452,7 +481,7 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Secret #15](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%2315)
     * 2 Box
     * [Reports ‐ Tennyson Report](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Tennyson-Report)
-    * [[Level 6 Access]]
+    * [[Level 5 Access]], 1 Box, [Reports ‐ AWE Rising Frequency](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-AWE-Rising-Frequency)
     * [Items ‐ Mirror Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Mirror-Supplement)
 * Prime Candidate Program
     * [[Title Card]]
@@ -682,6 +711,10 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Items ‐ VHS Tape Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-VHS-Tape-Supplement) (
     * [[Story Block Door]]
     * [[Fracture Required]]
+    * 2 Box
+    * [Found Footage](https://github.com/JernAndrews/Control-Archipelago/wiki/Found-Footage)
+    * [Items ‐ VHS Tape Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-VHS-Tape-Procedures)
+    * [Reports ‐ Talented Janitor](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Talented-Janitor)
 * Crossroads Return (w/ Emily)
     * Mission Start [Pope's Collection](https://github.com/JernAndrews/Control-Archipelago/wiki/Pope%27s-Collection)
     * Secret Lab Key Access, Final ID Card
@@ -762,27 +795,17 @@ DEAL WITH BOARD COUNTERMEASURES
 * Center Path
     * [[Astral Plane Puzzle]
 * Deep Cavern
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-
-
-    * 
-    * 
+    * 3 Box
+    * Mission Complete [The Nail](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Nail)
+    * Mission Start [The Pyramid](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Pyramid)
+    * [Board ‐ Astral Entities](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Astral-Entities)
+* Lower Crossroads
+    * [Ash ‐ Log 7: Changes](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-7%3A-Changes)
+    * [Marshall ‐ Two Birds, One Bomb](https://github.com/JernAndrews/Control-Archipelago/wiki/Marshall-%E2%80%90-Two-Birds%2C-One-Bomb)
+    * [Ash ‐ Log 8: Purpose](https://github.com/JernAndrews/Control-Archipelago/wiki/Ash-%E2%80%90-Log-8%3A-Purpose)
+    * [[Control Point - Lower Crossroads]]
+    * [Board ‐ Departure](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-Departure)
+    * [[Cutscene]]
     * 
     * 
     * 
@@ -792,6 +815,49 @@ DEAL WITH BOARD COUNTERMEASURES
     * 
     * 
 
+
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
 # Alan Wake DLC (Investigations)
 * Sector Head Office
     * Launch Required
@@ -905,6 +971,7 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Items ‐ Train Car Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Train-Car-Procedures)
     * [Non-Official ‐ Ahti Postcard](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Ahti-Postcard)
     * 2 Box
+    * [Interviews ‐ Suspect Interrogation](https://github.com/JernAndrews/Control-Archipelago/wiki/Interviews-%E2%80%90-Suspect-Interrogation)
     * [Events ‐ Eagle Limited Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Eagle-Limited-Supplement)
 * Shifted Passageway
     * [Reports ‐ Shaded Specimen Captured](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Shaded-Specimen-Captured)
@@ -927,6 +994,7 @@ DEAL WITH BOARD COUNTERMEASURES
     * [Research ‐ Wake Photograph](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Wake-Photograph)
     * [Reports ‐ Wake Evidence](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Wake-Evidence)
     * [Events ‐ Bright Falls (1976) Supplement](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Bright-Falls-%281976%29-Supplement)
+    * [Research ‐ Night Springs Screenplay Pg. 4](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Night-Springs-Screenplay-Pg.-4) (
     * [Recordings ‐ Dr. Hartman's Notes: Next Steps](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Dr.-Hartman%27s-Notes%3A-Next-Steps)
     * 3 Box
     * [[Cutscene]]
