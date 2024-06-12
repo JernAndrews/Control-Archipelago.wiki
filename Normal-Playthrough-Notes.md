@@ -93,7 +93,7 @@
 * black rock processing, door (level 4), 1 box, 2 docs, (levitate firewall)
 * ((control point NSC Engergy Converters Entrance
 * [[ABILITY UNLOCK]] ((spin unlock)) ((shatter unlock)) ((wearpon form upgrades)) ((construct level upgrade)
-* (mold accessible)
+* (mold accessible) 1 box, [Official ‐ Cafeteria Concerns](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Cafeteria-Concerns)
 * battle, shelter, 1 box
 * tower, power filling, 1 box, secret (levitate accessible)
 * room, 1 docs, locked progress door, shortcut elevator
@@ -263,11 +263,12 @@
     * [Presentations ‐ Oceanview Motel and Casino](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Oceanview-Motel-and-Casino)
     * [[Shelter]] 1 Box
     * [Recordings ‐ Expedition Debrief](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-Expedition-Debrief)
+    * [Official ‐ Marshall: Trench's Behavior](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Marshall%3A-Trench%27s-Behavior)
     * [[Story Block]] Talk to Arish
 * Black Rock Processing
     * [[Story Block]] Door to Right
     * [Items ‐ Swan Boat Procedures](https://github.com/JernAndrews/Control-Archipelago/wiki/Items-%E2%80%90-Swan-Boat-Procedures)
-    * [[Level 5 Access]] Door
+    * [[Level 5 Access]] Door - [Recordings ‐ FBC Reminder: Altered Workspace](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-FBC-Reminder%3A-Altered-Workspace)
     * Angel Fight [Hiss Research ‐ Hiss Distorted](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Distorted)
 * Black Rock Lab
     * [Presentations ‐ Black Rock (Multimedia)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Black-Rock-%28Multimedia%29)
@@ -571,6 +572,11 @@ DEAL WITH BOARD COUNTERMEASURES
     * [What a Mess: Talk to the Plants](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Talk-to-the-Plants)
     * [Research ‐ Ahti's Cabin](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Ahti%27s-Cabin)
     * [What a Mess: Take a Break](https://github.com/JernAndrews/Control-Archipelago/wiki/What-a-Mess%3A-Take-a-Break)
+* Firebreak Towards NSC
+    * [Secret #6](https://github.com/JernAndrews/Control-Archipelago/wiki/Secret-%236), 1 Box, Shortcut back
+    * [[Control Point - NSC Coolant Pumps Upper Level]]
+    * [Non-Official ‐ Furnace Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Furnace-Complaint)
+    * [[Shortcut]] NSC Coolant Pumps
 * Return to Quarry
     * [[Control Point - Black Rock Quarry]]
     * [Events ‐ Albany Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Albany-Summary)
@@ -606,7 +612,10 @@ DEAL WITH BOARD COUNTERMEASURES
     * [[Endgame Fight]]
     * [[Cutscene]]
     * [OoP ‐ Slide Projector](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Slide-Projector)
-    * Mission Start [The Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Foundation)
+    * Mission Start [The Foundation](https://github.com/JernAndrews/Control-Archipelago/wiki/The-Foundation)'
+    * [Reports ‐ Director Faden Photograph](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Director-Faden-Photograph)
+    * [Board ‐ The Future](https://github.com/JernAndrews/Control-Archipelago/wiki/Board-%E2%80%90-The-Future)
+    * [Trench ‐ Endless Grind](https://github.com/JernAndrews/Control-Archipelago/wiki/Trench-%E2%80%90-Endless-Grind)
 * Starting Foundation (Executive)
     * [Research ‐ The Formation](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-The-Formation)
     * [Hiss Research ‐ Variance in Alterations](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Variance-in-Alterations)
