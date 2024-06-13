@@ -1,46 +1,4 @@
-* 3 docs pre-ahti
-* [cutscene]
-* <<Control>>
-* 2 docs pre-trench suicide, 1 locked door (level 1), [central exec door]
-* [board cutscene] + multimedia check
-* [astral plane]
-* levitate/dash would matter, gives gun - might need to be untouched from random or possibly gunless runs?
-* (gun gives case file), also (trench photograph)
-* [cutscene]
-* (first possible materials) (materialsanity?? as way to bypass upgrades or add on), (research enemy)
-* 1 locked door (level 1) possible via gift
-* hotline starts, but no check given
-* 3 docs, 1 audios, 1 box - door to endgame SHOULD not be accessible despite being here, high levitate though might be okay
-* (first possible weapon mod) (modsanity??)
-* (Secret paintings!!!)
-* 2 docs pre-hiss in central, 1 radio??
-* <<central executive>>
-* first high level enemy, account of gun/mod level? account for player level?
-* another half hotline
-* ((control point)) Central Executive - disable access??? (fast travel available) (outfits accessible)
-* [Research ‐ Technological Restrictions](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Technological-Restrictions)
-* [Research ‐ Collective Unconscious](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Collective-Unconscious)
-* west central door (inaccessible)
-* jukebox room (jukebox not accessible)
-* room across jukebox (level 3)
-* east door (post cleanse) (level 1) (levitate accessible) (dash accessible?)
-* 1 docs, 4(5) box pre-pope-meeting, 1 radio???
-* post-its room (level 4)
-* trench office passage (shortcut open)
-* (CANNOT MELEE OUT OF COMBAT YET)
-* Dylans room accessible, can't have Dylan of course
-* board room accessible, (has 1 box), can't have pope pre-pope-meeting
-* central exec (can't have arish or marshall) pre-pope-meeting
-* [cutscene]
-* hiss failed save sequence (research enemy)
-* 1 docs (in vault) not visible pre-pope-meeting
-* pope-meeting
-* [cutscene]
-* updated mission, personal mod, 1 docs
-* pope questions - 6 count
-* west central door (accessible)
-* 1 box, alcove door (level 1)
-* (next section)
+
 * [Events ‐ Havana Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Havana-Summary)
 * 1 box, 1 docs (final ending room, obv. can't be accessible) (levitate accessible) (dash accessible?) (research enemy)
 * shelter (mold-blocked) (accessible w/ death)
@@ -148,6 +106,102 @@
 * ((control point Astral Exhibition)) 1 multimedia (astral plane),1 docs (astral exhibition), 1 multimedia (astral spike)
 
 ## (All linked)
+
+Note: Transfer Outfits/Ability/Inventory/Source
+* Outfit (current set), others presumably available
+* Materials: Okay
+* Source: Okay
+* Collectibles: None
+* Missions: None
+* Loadout: None, but shows Weapons
+* Weapon/Person Mods: Available as soon as Gun in First Astral Plane
+* Abilities: Not accessible, but possible only in Entrance
+* Level Access: None
+* Control Points: None
+* Weapon Forms/Levels: None, but accessible with Save Editor
+
+* Entrance
+    * [[Cutscene]] Intro
+    * [Official ‐ Prohibited Items Reminder](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Prohibited-Items-Reminder)
+    * [Reports ‐ Bureau Expenditures](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Bureau-Expenditures)
+    * [Official ‐ Security Order](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Security-Order)
+    * [Official ‐ R4 Reports Reminder](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-R4-Reports-Reminder)
+    * [[Cutscene]] Meet Ahti
+    * Mission Start [Welcome to the Oldest House](https://github.com/JernAndrews/Control-Archipelago/wiki/Welcome-to-the-Oldest-House)
+* Director's Office
+    * [[Level 1 Access]] 
+    * [Official ‐ Approved Terminology Reminder](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Approved-Terminology-Reminder)
+    * [[Story Block Door]] Towards Central Executive
+    * [Non-Official ‐ Trench: Do Not Disturb](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Trench%3A-Do-Not-Disturb)
+    * [[Pickup Gun]]
+    * [[Cutscene]] [[Astral Plane Puzzle]]
+    * [Presentations ‐ Objects of Power (Multimedia)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Objects-of-Power-%28Multimedia%29)
+    * [[Melee Available]] [[Pickup Gun in Astral]] [[Mods available]]
+    * [Reports ‐ Director Trench Photograph](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Director-Trench-Photograph)
+    * [OoP ‐ Service Weapon](https://github.com/JernAndrews/Control-Archipelago/wiki/OoP-%E2%80%90-Service-Weapon)
+    * [[Cutscene]]
+    * [Hiss Research ‐ Hiss Guard](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Guard)
+* Executive Affairs
+    * [Recordings ‐ FBC Reminder: Building Shifts](https://github.com/JernAndrews/Control-Archipelago/wiki/Recordings-%E2%80%90-FBC-Reminder%3A-Building-Shifts)
+    * [Official ‐ Executive Meeting Minutes](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Executive-Meeting-Minutes)
+    * [Non-Official ‐ Dinner Reservations](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Dinner-Reservations)
+    * [[Shelter]] 1 Box, [Official ‐ Marshall: AWE Investigations](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Marshall%3A-AWE-Investigations)
+* Central Executive
+    * [[Title Card]]
+    * [Official ‐ Visitor Evaluations](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Visitor-Evaluations)
+    * [Research ‐ Urban Legends](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Urban-Legends)
+    * [[Control Point - Central Executive]]
+    * [[Outfits Available]]
+    * [[Story Block Door]] Cafeteria
+    * [[Level 3 Access]]
+    * [[Story Block Door]] Jukebox
+    * [Research ‐ Control Points](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Control-Points)
+    * 5 Box
+    * [Non-Official ‐ Shifted Bathroom Complaint](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Shifted-Bathroom-Complaint)
+    * [[Level 4 Access]]
+    * [[Shortcut]] Director's Office
+    * [Research ‐ Technological Restrictions](https://github.com/JernAndrews/Control-Archipelago/wiki/Research-%E2%80%90-Technological-Restrictions)
+    * [Hiss Research ‐ Hiss Agent](https://github.com/JernAndrews/Control-Archipelago/wiki/Hiss-Research-%E2%80%90-Hiss-Agent)
+    * [[Cutscene]] Emily Discussion
+    * Mission Complete [Welcome to the Oldest House](https://github.com/JernAndrews/Control-Archipelago/wiki/Welcome-to-the-Oldest-House)
+    * Mission Start [Unknown Caller](https://github.com/JernAndrews/Control-Archipelago/wiki/Unknown-Caller)
+    * [Reports ‐ Portrait of Director Zachariah Trench](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Portrait-of-Director-Zachariah-Trench)
+* Cafeteria
+    * [[Level 1 Access]
+    * 1 Box
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+
 
 * Astral Exhibition
     * [[Presentations ‐ Astral Plane (Darling Presentation)]]
