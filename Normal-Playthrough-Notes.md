@@ -168,21 +168,22 @@ Note: Transfer Outfits/Ability/Inventory/Source
     * [Reports ‐ Portrait of Director Zachariah Trench](https://github.com/JernAndrews/Control-Archipelago/wiki/Reports-%E2%80%90-Portrait-of-Director-Zachariah-Trench)
 * Cafeteria
     * [[Level 1 Access]
-    * 1 Box
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+    * 3 Box
+    * [Official ‐ Travel Costs](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Travel-Costs)
+    * [Events ‐ Havana Summary](https://github.com/JernAndrews/Control-Archipelago/wiki/Events-%E2%80%90-Havana-Summary)
+    * [[Shelter]] 1 Box (can get w/o Mold)
+    * [Official ‐ Unstable Area Notice](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Unstable-Area-Notice)
+* Dead Letters
+    * [[Title Card]]
+    * [Dead Letters ‐ Machine God](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Machine-God)
+    * [[Control Point - Dead Letters]]
+    * [[Level 2 Access]]
+    * [Presentations ‐ Floppy Disk (Multimedia)](https://github.com/JernAndrews/Control-Archipelago/wiki/Presentations-%E2%80%90-Floppy-Disk-%28Multimedia%29)
+    * 2 Box
+    * [Dead Letters ‐ Singing Fish](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Singing-Fish)
+    * [Official ‐ Trench: Dead Letter Approval](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Trench%3A-Dead-Letter-Approval)
+    * [Dead Letters ‐ Dead Presidents](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Dead-Presidents)
+    * [Non-Official ‐ Book Club: Penny](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Book-Club%3A-Penny)
     * 
     * 
     * 
