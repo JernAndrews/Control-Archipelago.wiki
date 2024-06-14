@@ -184,9 +184,10 @@ Note: Transfer Outfits/Ability/Inventory/Source
     * [Official ‐ Trench: Dead Letter Approval](https://github.com/JernAndrews/Control-Archipelago/wiki/Official-%E2%80%90-Trench%3A-Dead-Letter-Approval)
     * [Dead Letters ‐ Dead Presidents](https://github.com/JernAndrews/Control-Archipelago/wiki/Dead-Letters-%E2%80%90-Dead-Presidents)
     * [Non-Official ‐ Book Club: Penny](https://github.com/JernAndrews/Control-Archipelago/wiki/Non-Official-%E2%80%90-Book-Club%3A-Penny)
-    * 
-    * 
-    * 
+    * [Threshold Kids ‐ Missing Momma](https://github.com/JernAndrews/Control-Archipelago/wiki/Threshold-Kids-%E2%80%90-Missing-Momma)
+    * [[Levitate Access]] Higher Levels
+* Communications Dept
+    * 1 Box
     * 
     * 
     * 
